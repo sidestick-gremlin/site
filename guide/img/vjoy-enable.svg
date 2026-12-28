@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Segoe UI, system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: vJoy's configuration tool (vJoyConf), simplified from v2.2.2.0; the "Enable vJoy" box circled and enlarged. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="20" y="10" width="270" height="400" rx="4" fill="#f3f3f3" stroke="#c8c8c8" stroke-width="1"/>
+  <rect x="20" y="10" width="270" height="22" rx="4" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="28" y="25" font-size="10" fill="#1b1b1b" text-anchor="start">vJoyConf - Configure vJoy Devices</text>
+  <rect x="30" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="44" y="51" font-size="8.5" fill="#999" text-anchor="middle">9</text>
+  <rect x="61" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="75" y="51" font-size="8.5" fill="#999" text-anchor="middle">10</text>
+  <rect x="92" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="106" y="51" font-size="8.5" fill="#999" text-anchor="middle">11</text>
+  <rect x="123" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="137" y="51" font-size="8.5" fill="#999" text-anchor="middle">12</text>
+  <rect x="154" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="168" y="51" font-size="8.5" fill="#999" text-anchor="middle">13</text>
+  <rect x="185" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="199" y="51" font-size="8.5" fill="#999" text-anchor="middle">14</text>
+  <rect x="216" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="230" y="51" font-size="8.5" fill="#999" text-anchor="middle">15</text>
+  <rect x="247" y="40" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="261" y="51" font-size="8.5" fill="#999" text-anchor="middle">16</text>
+  <rect x="30" y="56" width="29" height="15" rx="1" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="44" y="67" font-size="8.5" fill="#3a9a3a" text-anchor="middle">1</text>
+  <rect x="61" y="56" width="29" height="15" rx="1" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="75" y="67" font-size="8.5" fill="#3a9a3a" text-anchor="middle">2</text>
+  <rect x="92" y="56" width="29" height="15" rx="1" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="106" y="67" font-size="8.5" fill="#3a9a3a" text-anchor="middle">3</text>
+  <rect x="123" y="56" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="137" y="67" font-size="8.5" fill="#999" text-anchor="middle">4</text>
+  <rect x="154" y="56" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="168" y="67" font-size="8.5" fill="#999" text-anchor="middle">5</text>
+  <rect x="185" y="56" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="199" y="67" font-size="8.5" fill="#999" text-anchor="middle">6</text>
+  <rect x="216" y="56" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="230" y="67" font-size="8.5" fill="#999" text-anchor="middle">7</text>
+  <rect x="247" y="56" width="29" height="15" rx="1" fill="#eee" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="261" y="67" font-size="8.5" fill="#999" text-anchor="middle">8</text>
+  <text x="30" y="90" font-size="9.5" fill="#1b1b1b" text-anchor="start">vJoy Device: 1</text>
+  <text x="130" y="90" font-size="9.5" fill="#1b1b1b" text-anchor="start">(v2.2.2.0)</text>
+  <rect x="30" y="100" width="82" height="240" rx="2" fill="none" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="36" y="112" font-size="9" fill="#1b1b1b" text-anchor="start">Axes (max 8)</text>
+  <rect x="36" y="118.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 122.5 L39.78 124.0 L42.5 121.0" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="126.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">X</text>
+  <rect x="36" y="131.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 136.0 L39.78 137.5 L42.5 134.5" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="139.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Y</text>
+  <rect x="36" y="145.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 149.5 L39.78 151.0 L42.5 148.0" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="153.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Z</text>
+  <rect x="36" y="158.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 163.0 L39.78 164.5 L42.5 161.5" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="166.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Rx</text>
+  <rect x="36" y="172.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 176.5 L39.78 178.0 L42.5 175.0" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="180.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Ry</text>
+  <rect x="36" y="185.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 190.0 L39.78 191.5 L42.5 188.5" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="193.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Rz</text>
+  <rect x="36" y="199.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 203.5 L39.78 205.0 L42.5 202.0" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="207.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Slider</text>
+  <rect x="36" y="212.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M38.5 217.0 L39.78 218.5 L42.5 215.5" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="49" y="220.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Dial/Slider2</text>
+  <rect x="36" y="226.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="234.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Wheel</text>
+  <rect x="36" y="239.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="247.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Accelerator</text>
+  <rect x="36" y="253.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="261.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Brake</text>
+  <rect x="36" y="266.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="274.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Clutch</text>
+  <rect x="36" y="280.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="288.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Steering</text>
+  <rect x="36" y="293.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="301.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Aileron</text>
+  <rect x="36" y="307.0" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="315.0" font-size="8.5" fill="#1b1b1b" text-anchor="start">Rudder</text>
+  <rect x="36" y="320.5" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="49" y="328.5" font-size="8.5" fill="#1b1b1b" text-anchor="start">Throttle</text>
+  <rect x="120" y="100" width="74" height="36" rx="2" fill="none" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="124" y="111" font-size="8" fill="#1b1b1b" text-anchor="start">Number of Buttons</text>
+  <rect x="132" y="116" width="50" height="14" rx="1" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="176" y="127" font-size="8.5" fill="#1b1b1b" text-anchor="end">126</text>
+  <rect x="120" y="142" width="74" height="80" rx="2" fill="none" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="124" y="153" font-size="8" fill="#1b1b1b" text-anchor="start">POV Hat Switch</text>
+  <text x="126" y="166" font-size="8" fill="#1b1b1b" text-anchor="start">○ 4 Directions</text>
+  <text x="126" y="178" font-size="8" fill="#1b1b1b" text-anchor="start">● Continuous</text>
+  <rect x="132" y="184" width="50" height="34" rx="1" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <rect x="202" y="100" width="80" height="175" rx="2" fill="none" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="206" y="111" font-size="8" fill="#1b1b1b" text-anchor="start">Force Feedback</text>
+  <rect x="206" y="117" width="9" height="9" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="218" y="125" font-size="8" fill="#1b1b1b" text-anchor="start">Enable Effects</text>
+  <rect x="210" y="134" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="148" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="162" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="176" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="190" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="204" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="218" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="232" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="210" y="246" width="60" height="6" rx="0" fill="#e2e2e2" stroke="none" stroke-width="1"/>
+  <rect x="130" y="288" width="50" height="18" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="155.0" y="301.0" font-size="12" fill="#1b1b1b" text-anchor="middle">Apply</text>
+  <rect x="186" y="288" width="50" height="18" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="211.0" y="301.0" font-size="12" fill="#1b1b1b" text-anchor="middle">Undo</text>
+  <rect x="130" y="310" width="106" height="18" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="183.0" y="323.0" font-size="12" fill="#1b1b1b" text-anchor="middle">Delete Device</text>
+  <text x="30" y="350" font-size="8" fill="#1b1b1b" text-anchor="start">Enabling FFB effects on one device will make all vJoy</text>
+  <text x="30" y="361" font-size="8" fill="#1b1b1b" text-anchor="start">Devices be detected as FFB devices. Yet, …</text>
+  <line x1="20" y1="372" x2="290" y2="372" stroke="#c8c8c8" stroke-width="1"/>
+  <rect x="28" y="384" width="10" height="10" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M30.5 389.0 L32.2 391 L35.5 387" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="42" y="393" font-size="9.5" fill="#1b1b1b" text-anchor="start">Enable vJoy</text>
+  <rect x="150" y="380" width="70" height="18" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="185.0" y="393.0" font-size="12" fill="#1b1b1b" text-anchor="middle">Reset All</text>
+  <ellipse cx="62" cy="389" rx="40" ry="14" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <path d="M104 382 L420 280" stroke="#85b7eb" stroke-width="3" marker-end="url(#ah)"/>
+  <rect x="430" y="230" width="250" height="100" rx="6" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <rect x="454" y="266" width="28" height="28" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M456.5 280.0 L465.76 291 L479.5 269" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="494" y="288" font-size="22" fill="#1b1b1b" text-anchor="start">Enable vJoy</text>
+  <ellipse cx="550" cy="280" rx="112" ry="34" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="555" y="356" font-size="12" fill="#888780" text-anchor="middle">Bottom-left corner, under everything:</text>
+  <text x="555" y="372" font-size="12" fill="#888780" text-anchor="middle">easy to miss.</text>
+</svg>

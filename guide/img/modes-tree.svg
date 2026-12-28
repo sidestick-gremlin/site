@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 24 720 234" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the mode tree editor, Combat selected with its two "+" (beside, under). Same modes and colors as modes-list.svg. -->
+  <rect x="350" y="24" width="360" height="234" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="362" y="46" font-size="11.5" fill="#f1efe8" text-anchor="start"><tspan fill="#888780">Star Citizen ›</tspan> Modes</text>
+  <path d="M500 94 V112 M430 124 V112 H570 V124 M570 158 V196" stroke="#6b6a66" stroke-width="1.2" fill="none"/>
+  <rect x="450" y="60" width="100" height="34" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="462" cy="72" r="3.5" fill="#7062eb"/>
+  <text x="502" y="75" font-size="12" fill="#f1efe8" text-anchor="middle">Default</text>
+  <text x="502" y="88" font-size="9.5" fill="#b4b2a9" text-anchor="middle">start mode</text>
+  <rect x="380" y="124" width="100" height="34" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="392" cy="141" r="3.5" fill="#23bc9f"/>
+  <text x="432" y="145" font-size="12" fill="#f1efe8" text-anchor="middle">Flight</text>
+  <rect x="520" y="124" width="100" height="34" rx="5" fill="#3a2834" stroke="#de52b4" stroke-width="1.5"/>
+  <circle cx="532" cy="141" r="3.5" fill="#de52b4"/>
+  <text x="572" y="145" font-size="12" fill="#f1efe8" text-anchor="middle">Combat</text>
+  <rect x="520" y="196" width="100" height="34" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="532" cy="213" r="3.5" fill="#40c4d8"/>
+  <text x="572" y="217" font-size="12" fill="#f1efe8" text-anchor="middle">Missiles</text>
+  <rect x="626" y="133" width="16" height="16" rx="3" fill="#1f1e1c" stroke="#85b7eb" stroke-width="1"/>
+  <text x="634" y="145.5" font-size="12" fill="#f1efe8" text-anchor="middle">+</text>
+  <rect x="562" y="166" width="16" height="16" rx="3" fill="#1f1e1c" stroke="#85b7eb" stroke-width="1"/>
+  <text x="570" y="178.5" font-size="12" fill="#f1efe8" text-anchor="middle">+</text>
+  <text x="648" y="138" font-size="10.5" fill="#85b7eb" text-anchor="start">same</text>
+  <text x="648" y="151" font-size="10.5" fill="#85b7eb" text-anchor="start">level</text>
+  <text x="586" y="178" font-size="10.5" fill="#85b7eb" text-anchor="start">inherits from Combat</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a cycle of three rows: each press sends the next one, after the last the first again. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <text x="130" y="20" font-size="12" fill="#85b7eb" text-anchor="middle">1st press</text>
+  <rect x="40" y="30" width="180" height="56" rx="8" fill="#262523" stroke="#e5a03a" stroke-width="1.4"/>
+  <text x="130" y="55" font-size="15" fill="#f1efe8" text-anchor="middle" font-weight="600">F1</text>
+  <text x="130" y="74" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the cockpit</text>
+  <path d="M226 58 L262 58" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <text x="360" y="20" font-size="12" fill="#85b7eb" text-anchor="middle">2nd press</text>
+  <rect x="270" y="30" width="180" height="56" rx="8" fill="#262523" stroke="#6b6a66" stroke-width="1.4"/>
+  <text x="360" y="55" font-size="15" fill="#f1efe8" text-anchor="middle" font-weight="600">F2</text>
+  <text x="360" y="74" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the outside</text>
+  <path d="M456 58 L492 58" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <text x="590" y="20" font-size="12" fill="#85b7eb" text-anchor="middle">3rd press</text>
+  <rect x="500" y="30" width="180" height="56" rx="8" fill="#262523" stroke="#6b6a66" stroke-width="1.4"/>
+  <text x="590" y="55" font-size="15" fill="#f1efe8" text-anchor="middle" font-weight="600">F3</text>
+  <text x="590" y="74" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the map</text>
+  <path d="M590 92 V112 Q590 122 580 122 H140 Q130 122 130 112 V94" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <text x="360" y="142" font-size="12" fill="#85b7eb" text-anchor="middle">4th press: round again</text>
+</svg>

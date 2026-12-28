@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a repeat stopped by a second press, by letting go, or after a number of runs. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="700" height="80" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="46" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">until pressed again</text>
+  <text x="26" y="64" font-size="11" fill="#b4b2a9" text-anchor="start">the next press stops it</text>
+  <line x1="552.667" y1="20" x2="552.667" y2="80" stroke="#6b6a66" stroke-width="1" stroke-dasharray="2 4"/>
+  <rect x="282.429" y="28" width="16.2143" height="15" fill="#e5a03a" opacity="0.35"/>
+  <rect x="552.667" y="28" width="16.2143" height="15" fill="#e5a03a" opacity="0.35"/>
+  <path d="M250 43 H282.429 V28 H298.643 V43 H552.667 V28 H568.881 V43 H704" fill="none" stroke="#e5a03a" stroke-width="2"/>
+  <rect x="282.429" y="60" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="390.524" y="60" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="498.619" y="60" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M250 75 H282.429 V60 H312.695 V75 H390.524 V60 H420.79 V75 H498.619 V60 H528.886 V75 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="240" y="40" font-size="10" fill="#888780" text-anchor="end">button</text>
+  <text x="240" y="72" font-size="10" fill="#888780" text-anchor="end">macro</text>
+  <rect x="10" y="98" width="700" height="80" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="134" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">while held</text>
+  <text x="26" y="152" font-size="11" fill="#b4b2a9" text-anchor="start">letting go stops it</text>
+  <line x1="552.667" y1="108" x2="552.667" y2="168" stroke="#6b6a66" stroke-width="1" stroke-dasharray="2 4"/>
+  <rect x="282.429" y="116" width="270.238" height="15" fill="#e5a03a" opacity="0.35"/>
+  <path d="M250 131 H282.429 V116 H552.667 V131 H704" fill="none" stroke="#e5a03a" stroke-width="2"/>
+  <rect x="282.429" y="148" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="390.524" y="148" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="498.619" y="148" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M250 163 H282.429 V148 H312.695 V163 H390.524 V148 H420.79 V163 H498.619 V148 H528.886 V163 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="240" y="128" font-size="10" fill="#888780" text-anchor="end">button</text>
+  <text x="240" y="160" font-size="10" fill="#888780" text-anchor="end">macro</text>
+  <rect x="10" y="186" width="700" height="80" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="222" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">times: 3</text>
+  <text x="26" y="240" font-size="11" fill="#b4b2a9" text-anchor="start">it stops on its own</text>
+  <rect x="282.429" y="204" width="16.2143" height="15" fill="#e5a03a" opacity="0.35"/>
+  <path d="M250 219 H282.429 V204 H298.643 V219 H704" fill="none" stroke="#e5a03a" stroke-width="2"/>
+  <rect x="282.429" y="236" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="390.524" y="236" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="498.619" y="236" width="30.2667" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M250 251 H282.429 V236 H312.695 V251 H390.524 V236 H420.79 V251 H498.619 V236 H528.886 V251 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="240" y="216" font-size="10" fill="#888780" text-anchor="end">button</text>
+  <text x="240" y="248" font-size="10" fill="#888780" text-anchor="end">macro</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 124" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a condition's light: the mode's color while it is false, green while it is true. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="340" height="104" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="36" font-size="11.5" fill="#b4b2a9" text-anchor="start">Condition</text>
+  <text x="160" y="36" font-size="11.5" fill="#e08a2e" text-anchor="start">false</text>
+  <text x="26" y="64" font-size="11.5" fill="#b4b2a9" text-anchor="start">Curve</text>
+  <text x="160" y="64" font-size="11.5" fill="#f1efe8" text-anchor="start">Flight</text>
+  <text x="26" y="92" font-size="11.5" fill="#b4b2a9" text-anchor="start">LED</text>
+  <text x="160" y="92" font-size="11.5" fill="#f1efe8" text-anchor="start">the mode's color</text>
+  <circle cx="296" cy="62" r="20" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="296" cy="62" r="12" fill="#7062eb" opacity="0.75"/>
+  <rect x="370" y="10" width="340" height="104" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="386" y="36" font-size="11.5" fill="#b4b2a9" text-anchor="start">Condition</text>
+  <text x="520" y="36" font-size="11.5" fill="#4cb05a" text-anchor="start">true</text>
+  <text x="386" y="64" font-size="11.5" fill="#b4b2a9" text-anchor="start">Curve</text>
+  <text x="520" y="64" font-size="11.5" fill="#f1efe8" text-anchor="start">Precision</text>
+  <text x="386" y="92" font-size="11.5" fill="#b4b2a9" text-anchor="start">LED</text>
+  <text x="520" y="92" font-size="11.5" fill="#f1efe8" text-anchor="start">its light: green</text>
+  <circle cx="656" cy="62" r="30" fill="#35e05a" opacity="0.18"/>
+  <circle cx="656" cy="62" r="20" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="656" cy="62" r="12" fill="#35e05a" opacity="1"/>
+</svg>

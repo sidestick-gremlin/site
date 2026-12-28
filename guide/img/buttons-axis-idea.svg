@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: presses moving an axis: three up, three steps; nothing, it stays; two down, two steps back. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="700" height="64" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="28" y="47" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">Up, three times</text>
+  <rect x="150" y="30" width="24" height="24" rx="4" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1.4"/>
+  <text x="162" y="46.5" font-size="11" fill="#f1efe8" text-anchor="middle">▲</text>
+  <rect x="180" y="30" width="24" height="24" rx="4" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1.4"/>
+  <text x="192" y="46.5" font-size="11" fill="#f1efe8" text-anchor="middle">▲</text>
+  <rect x="210" y="30" width="24" height="24" rx="4" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1.4"/>
+  <text x="222" y="46.5" font-size="11" fill="#f1efe8" text-anchor="middle">▲</text>
+  <rect x="280" y="45" width="250" height="6" rx="3" fill="#444441"/>
+  <line x1="280" y1="41" x2="280" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="305" y1="41" x2="305" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="330" y1="41" x2="330" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="355" y1="41" x2="355" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="380" y1="41" x2="380" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="405" y1="38" x2="405" y2="58" stroke="#888780" stroke-width="1.5"/>
+  <line x1="430" y1="41" x2="430" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="455" y1="41" x2="455" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="480" y1="41" x2="480" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="505" y1="41" x2="505" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="530" y1="41" x2="530" y2="55" stroke="#5c5b57" stroke-width="1"/>
+  <rect x="405" y="45" width="75" height="6" rx="0" fill="#6cc070"/>
+  <path d="M405 37 Q417.5 23 430 37" fill="none" stroke="#85b7eb" stroke-width="1.8" marker-end="url(#ah)"/>
+  <path d="M430 37 Q442.5 23 455 37" fill="none" stroke="#85b7eb" stroke-width="1.8" marker-end="url(#ah)"/>
+  <path d="M455 37 Q467.5 23 480 37" fill="none" stroke="#85b7eb" stroke-width="1.8" marker-end="url(#ah)"/>
+  <circle cx="405" cy="48" r="4" fill="#888780" stroke="#1f1e1c" stroke-width="1.2"/>
+  <circle cx="480" cy="48" r="5.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="556" y="52" font-size="11.5" fill="#b4b2a9" text-anchor="start">it moves three steps</text>
+  <rect x="10" y="82" width="700" height="64" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="28" y="119" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">Nothing</text>
+  <rect x="280" y="117" width="250" height="6" rx="3" fill="#444441"/>
+  <line x1="280" y1="113" x2="280" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="305" y1="113" x2="305" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="330" y1="113" x2="330" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="355" y1="113" x2="355" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="380" y1="113" x2="380" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="405" y1="110" x2="405" y2="130" stroke="#888780" stroke-width="1.5"/>
+  <line x1="430" y1="113" x2="430" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="455" y1="113" x2="455" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="480" y1="113" x2="480" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="505" y1="113" x2="505" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="530" y1="113" x2="530" y2="127" stroke="#5c5b57" stroke-width="1"/>
+  <rect x="405" y="117" width="75" height="6" rx="0" fill="#6cc070"/>
+  <circle cx="480" cy="120" r="5.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="556" y="124" font-size="11.5" fill="#b4b2a9" text-anchor="start">it stays there</text>
+  <rect x="10" y="154" width="700" height="64" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="28" y="191" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">Down, twice</text>
+  <rect x="150" y="174" width="24" height="24" rx="4" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1.4"/>
+  <text x="162" y="190.5" font-size="11" fill="#f1efe8" text-anchor="middle">▼</text>
+  <rect x="180" y="174" width="24" height="24" rx="4" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1.4"/>
+  <text x="192" y="190.5" font-size="11" fill="#f1efe8" text-anchor="middle">▼</text>
+  <rect x="280" y="189" width="250" height="6" rx="3" fill="#444441"/>
+  <line x1="280" y1="185" x2="280" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="305" y1="185" x2="305" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="330" y1="185" x2="330" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="355" y1="185" x2="355" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="380" y1="185" x2="380" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="405" y1="182" x2="405" y2="202" stroke="#888780" stroke-width="1.5"/>
+  <line x1="430" y1="185" x2="430" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="455" y1="185" x2="455" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="480" y1="185" x2="480" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="505" y1="185" x2="505" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <line x1="530" y1="185" x2="530" y2="199" stroke="#5c5b57" stroke-width="1"/>
+  <rect x="405" y="189" width="25" height="6" rx="0" fill="#6cc070"/>
+  <path d="M455 181 Q442.5 167 430 181" fill="none" stroke="#85b7eb" stroke-width="1.8" marker-end="url(#ah)"/>
+  <path d="M480 181 Q467.5 167 455 181" fill="none" stroke="#85b7eb" stroke-width="1.8" marker-end="url(#ah)"/>
+  <circle cx="480" cy="192" r="4" fill="#888780" stroke="#1f1e1c" stroke-width="1.2"/>
+  <circle cx="430" cy="192" r="5.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="556" y="196" font-size="11.5" fill="#b4b2a9" text-anchor="start">it comes back two steps</text>
+</svg>

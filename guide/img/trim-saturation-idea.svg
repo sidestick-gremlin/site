@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 238" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: what the game gets for a stick: a trim shifts the line, its rest included; saturation turns it around its rest. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="340" height="218" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="30" y="34" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Trim</text>
+  <rect x="370" y="10" width="340" height="218" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="390" y="34" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Saturation</text>
+  <rect x="30" y="48" width="150" height="150" rx="3" fill="#1f1e1c" stroke="#444441" stroke-width="1"/>
+  <line x1="105" y1="48" x2="105" y2="198" stroke="#444441" stroke-width="1"/>
+  <line x1="30" y1="123" x2="180" y2="123" stroke="#444441" stroke-width="1"/>
+  <path d="M30 198 L180 48" fill="none" stroke="#888780" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M30 175.5 L157.5 48 L180 48" fill="none" stroke="#e8a33d" stroke-width="2.5"/>
+  <circle cx="105" cy="123" r="4.5" fill="#888780" stroke="#1f1e1c" stroke-width="1.2"/>
+  <path d="M105 118 L105 108.5" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <circle cx="105" cy="100.5" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="196" y="84" font-size="11.5" fill="#e8a33d" text-anchor="start" font-weight="600">the rest moves</text>
+  <text x="196" y="102" font-size="11" fill="#b4b2a9" text-anchor="start">and everything with it</text>
+  <line x1="196" y1="130" x2="216" y2="130" stroke="#888780" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="222" y="134" font-size="10.5" fill="#888780" text-anchor="start">without trim</text>
+  <text x="105" y="216" font-size="10.5" fill="#888780" text-anchor="middle">your stick</text>
+  <rect x="390" y="48" width="150" height="150" rx="3" fill="#1f1e1c" stroke="#444441" stroke-width="1"/>
+  <line x1="465" y1="48" x2="465" y2="198" stroke="#444441" stroke-width="1"/>
+  <line x1="390" y1="123" x2="540" y2="123" stroke="#444441" stroke-width="1"/>
+  <path d="M390 198 L540 48" fill="none" stroke="#888780" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M390 198 L412.5 198 L517.5 48 L540 48" fill="none" stroke="#23bc9f" stroke-width="2.5"/>
+  <path d="M390 175.5 L540 70.5" fill="none" stroke="#22b8cf" stroke-width="2.5"/>
+  <circle cx="465" cy="123" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="556" y="76" font-size="11.5" fill="#23bc9f" text-anchor="start" font-weight="600">knob up: stronger</text>
+  <text x="556" y="93" font-size="10.5" fill="#b4b2a9" text-anchor="start">everything comes earlier</text>
+  <text x="556" y="121" font-size="11.5" fill="#22b8cf" text-anchor="start" font-weight="600">knob down: softer</text>
+  <text x="556" y="138" font-size="10.5" fill="#b4b2a9" text-anchor="start">the full stroke gives less</text>
+  <text x="556" y="168" font-size="11" fill="#f1efe8" text-anchor="start">the rest stays the rest</text>
+  <text x="465" y="216" font-size="10.5" fill="#888780" text-anchor="middle">your stick</text>
+</svg>

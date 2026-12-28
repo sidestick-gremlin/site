@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 264" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the split creator on a throttle: the yellow handles are the cut, the white ends trim, each part rests at the cut and is full at its end. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="40" y="10" width="640" height="204" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="58" y="36" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Split · Throttle</text>
+  <rect x="76" y="87" width="568" height="8" rx="4" fill="#444441" opacity="1"/>
+  <rect x="76" y="84" width="272.64" height="14" rx="0" fill="#22b8cf" opacity="0.7"/>
+  <rect x="371.36" y="84" width="272.64" height="14" rx="0" fill="#e8a33d" opacity="0.7"/>
+  <line x1="76" y1="82" x2="76" y2="106" stroke="#f1efe8" stroke-width="3"/>
+  <text x="76" y="120" font-size="10.5" fill="#b4b2a9" text-anchor="middle">0</text>
+  <line x1="348.64" y1="82" x2="348.64" y2="106" stroke="#e6c84a" stroke-width="3"/>
+  <text x="348.64" y="120" font-size="10.5" fill="#b4b2a9" text-anchor="middle">48</text>
+  <line x1="371.36" y1="82" x2="371.36" y2="106" stroke="#e6c84a" stroke-width="3"/>
+  <text x="371.36" y="120" font-size="10.5" fill="#b4b2a9" text-anchor="middle">52</text>
+  <line x1="644" y1="82" x2="644" y2="106" stroke="#f1efe8" stroke-width="3"/>
+  <text x="644" y="120" font-size="10.5" fill="#b4b2a9" text-anchor="middle">100 %</text>
+  <text x="338.64" y="72" font-size="10.5" fill="#22b8cf" text-anchor="end">rest</text>
+  <text x="381.36" y="72" font-size="10.5" fill="#e8a33d" text-anchor="start">rest</text>
+  <path d="M306.64 68 L106 68" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="76" y="72" font-size="10.5" fill="#22b8cf" text-anchor="start">full</text>
+  <path d="M413.36 68 L614 68" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="644" y="72" font-size="10.5" fill="#e8a33d" text-anchor="end">full</text>
+  <rect x="58" y="146" width="292" height="48" rx="5" fill="#2c2c2a" stroke="#22b8cf" stroke-width="1.3"/>
+  <text x="70" y="165" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">Low · 0 to 48 %</text>
+  <text x="338" y="165" font-size="11.5" fill="#85b7eb" text-anchor="end">→ vJoy 2 Ry</text>
+  <text x="70" y="184" font-size="10.5" fill="#888780" text-anchor="start">rests at 48 %, full at its other end</text>
+  <rect x="370" y="146" width="292" height="48" rx="5" fill="#2c2c2a" stroke="#e8a33d" stroke-width="1.3"/>
+  <text x="382" y="165" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">High · 52 to 100 %</text>
+  <text x="650" y="165" font-size="11.5" fill="#85b7eb" text-anchor="end">→ vJoy 2 Rx</text>
+  <text x="382" y="184" font-size="10.5" fill="#888780" text-anchor="start">rests at 52 %, full at its other end</text>
+  <ellipse cx="360" cy="102" rx="32" ry="26" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <path d="M360 232 L360 131" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="360" y="248" font-size="11.5" fill="#85b7eb" text-anchor="middle">drag: where it's cut</text>
+  <text x="204" y="234" font-size="12" fill="#22b8cf" text-anchor="middle">reverse</text>
+  <text x="516" y="234" font-size="12" fill="#e8a33d" text-anchor="middle">forward</text>
+</svg>

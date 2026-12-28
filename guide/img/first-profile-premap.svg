@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the pre-map dialog: a line per device and its vJoy device, "Do it" circled. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="60" y="10" width="580" height="310" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.6"/>
+  <text x="78" y="36" font-size="14" fill="#f1efe8" text-anchor="start" font-weight="600">Pre-map</text>
+  <text x="78" y="56" font-size="11.5" fill="#b4b2a9" text-anchor="start">Each device&#x27;s axes to axes, buttons to buttons, hats to hats, on one vJoy device.</text>
+  <rect x="78" y="72" width="544" height="38" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="90" y="88" font-size="12.5" fill="#f1efe8" text-anchor="start">Left stick</text>
+  <rect x="168" y="77" width="30" height="14" rx="3" fill="none" stroke="#85b7eb" stroke-width="0.8"/>
+  <text x="183" y="87" font-size="9.5" fill="#85b7eb" text-anchor="middle">new</text>
+  <text x="90" y="103" font-size="10.5" fill="#888780" text-anchor="start">6 axes · 35 buttons · 1 hat</text>
+  <rect x="472" y="80" width="70" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="482" y="95" font-size="11.5" fill="#f1efe8" text-anchor="start">vJoy 1  ⌄</text>
+  <rect x="78" y="116" width="544" height="38" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="90" y="132" font-size="12.5" fill="#f1efe8" text-anchor="start">Throttle</text>
+  <rect x="154" y="121" width="30" height="14" rx="3" fill="none" stroke="#85b7eb" stroke-width="0.8"/>
+  <text x="169" y="131" font-size="9.5" fill="#85b7eb" text-anchor="middle">new</text>
+  <text x="90" y="147" font-size="10.5" fill="#888780" text-anchor="start">7 axes · 55 buttons · 0 hats</text>
+  <rect x="472" y="124" width="70" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="482" y="139" font-size="11.5" fill="#f1efe8" text-anchor="start">vJoy 2  ⌄</text>
+  <rect x="78" y="160" width="544" height="38" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="90" y="176" font-size="12.5" fill="#f1efe8" text-anchor="start">Rudder pedals</text>
+  <rect x="189" y="165" width="30" height="14" rx="3" fill="none" stroke="#85b7eb" stroke-width="0.8"/>
+  <text x="204" y="175" font-size="9.5" fill="#85b7eb" text-anchor="middle">new</text>
+  <text x="90" y="191" font-size="10.5" fill="#888780" text-anchor="start">3 axes · 0 buttons · 0 hats</text>
+  <rect x="472" y="168" width="70" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="482" y="183" font-size="11.5" fill="#f1efe8" text-anchor="start">vJoy 3  ⌄</text>
+  <rect x="78" y="212" width="176" height="44" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="88" y="230" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">vJoy 1</text>
+  <text x="88" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes 6/8 · buttons 35/128</text>
+  <rect x="262" y="212" width="176" height="44" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="272" y="230" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">vJoy 2</text>
+  <text x="272" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes 7/8 · buttons 55/127</text>
+  <rect x="446" y="212" width="176" height="44" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="456" y="230" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">vJoy 3</text>
+  <text x="456" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes 3/8 · buttons 0/126</text>
+  <text x="78" y="292" font-size="11" fill="#888780" text-anchor="start">3 devices to map. Ctrl+Z undoes it all.</text>
+  <rect x="408" y="276" width="96" height="24" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="0.8"/>
+  <text x="456.0" y="292.0" font-size="12" fill="#b4b2a9" text-anchor="middle">Propose again</text>
+  <rect x="510" y="276" width="56" height="24" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="0.8"/>
+  <text x="538.0" y="292.0" font-size="12" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+  <rect x="572" y="276" width="52" height="24" rx="5" fill="#2c2c2a" stroke="#22c55e" stroke-width="1"/>
+  <text x="598" y="292" font-size="12" fill="#22c55e" text-anchor="middle">Do it</text>
+  <ellipse cx="598" cy="288" rx="36" ry="20" fill="none" stroke="#85b7eb" stroke-width="3"/>
+</svg>

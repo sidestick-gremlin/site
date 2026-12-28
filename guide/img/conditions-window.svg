@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the conditions window, the precision curve's three rows, any; what each part is. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="120" y="10" width="480" height="232" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="138" y="36" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Conditions</text>
+  <text x="208" y="36" font-size="11" fill="#888780" text-anchor="start">· vJoy 1 X preset "Precision" · Stick · X axis</text>
+  <rect x="138" y="50" width="36" height="22" rx="5" fill="#2c2c2a" stroke="#2c2c2a" stroke-width="1"/>
+  <text x="156.0" y="65" font-size="11" fill="#b4b2a9" text-anchor="middle">all</text>
+  <rect x="178" y="50" width="40" height="22" rx="5" fill="#444441" stroke="#6b6a66" stroke-width="1"/>
+  <text x="198.0" y="65" font-size="11" fill="#f1efe8" text-anchor="middle">any</text>
+  <line x1="138" y1="80" x2="582" y2="80" stroke="#444441" stroke-width="1"/>
+  <rect x="138" y="84" width="3" height="24" fill="#23bc9f"/>
+  <text x="150" y="100" font-size="11.5" fill="#f1efe8" text-anchor="start">Throttle · zone Precision <tspan fill="#888780" dx="4">on</tspan></text>
+  <text x="386" y="100" font-size="11" fill="#b4b2a9" text-anchor="start">Edit zone</text>
+  <text x="456" y="100" font-size="11.5" fill="#e08a2e" text-anchor="start">false</text>
+  <rect x="496" y="90" width="12" height="12" rx="2" fill="none" stroke="#6b6a66" stroke-width="1"/>
+  <text x="514" y="100" font-size="11" fill="#f1efe8" text-anchor="start">Invert</text>
+  <path d="M564 92 H574 M567 92 V90 H571 V92 M565.5 92 L566.3 102 H571.7 L572.5 92" stroke="#888780" stroke-width="1.1" fill="none"/>
+  <line x1="138" y1="110" x2="582" y2="110" stroke="#444441" stroke-width="1"/>
+  <rect x="138" y="112" width="3" height="24" fill="#23bc9f"/>
+  <text x="150" y="128" font-size="11.5" fill="#f1efe8" text-anchor="start">Throttle · zone Gear down <tspan fill="#888780" dx="4">on</tspan></text>
+  <text x="386" y="128" font-size="11" fill="#b4b2a9" text-anchor="start">Edit zone</text>
+  <text x="456" y="128" font-size="11.5" fill="#4cb05a" text-anchor="start">true</text>
+  <rect x="496" y="118" width="12" height="12" rx="2" fill="none" stroke="#6b6a66" stroke-width="1"/>
+  <text x="514" y="128" font-size="11" fill="#f1efe8" text-anchor="start">Invert</text>
+  <path d="M564 120 H574 M567 120 V118 H571 V120 M565.5 120 L566.3 130 H571.7 L572.5 120" stroke="#888780" stroke-width="1.1" fill="none"/>
+  <line x1="138" y1="138" x2="582" y2="138" stroke="#444441" stroke-width="1"/>
+  <rect x="138" y="140" width="3" height="24" fill="#23bc9f"/>
+  <text x="150" y="156" font-size="11.5" fill="#f1efe8" text-anchor="start">Throttle · Button 50 <tspan fill="#888780" dx="4">held</tspan></text>
+  <text x="456" y="156" font-size="11.5" fill="#e08a2e" text-anchor="start">false</text>
+  <rect x="496" y="146" width="12" height="12" rx="2" fill="none" stroke="#6b6a66" stroke-width="1"/>
+  <text x="514" y="156" font-size="11" fill="#f1efe8" text-anchor="start">Invert</text>
+  <path d="M564 148 H574 M567 148 V146 H571 V148 M565.5 148 L566.3 158 H571.7 L572.5 148" stroke="#888780" stroke-width="1.1" fill="none"/>
+  <line x1="138" y1="166" x2="582" y2="166" stroke="#444441" stroke-width="1"/>
+  <rect x="138" y="174" width="82" height="22" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <text x="179.0" y="189" font-size="11" fill="#f1efe8" text-anchor="middle">+ Condition</text>
+  <text x="230" y="189" font-size="11" fill="#888780" text-anchor="start">or Ctrl + press an input</text>
+  <line x1="138" y1="204" x2="582" y2="204" stroke="#444441" stroke-width="1"/>
+  <text x="138" y="226" font-size="11.5" fill="#f1efe8" text-anchor="start">Now: <tspan fill="#4cb05a">true</tspan> <tspan fill="#b4b2a9">(any must be true)</tspan></text>
+  <rect x="326" y="211" width="92" height="22" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <text x="379" y="226" font-size="11" fill="#f1efe8" text-anchor="middle">Light: green</text>
+  <circle cx="339" cy="222" r="4" fill="#4cb05a"/>
+  <rect x="470" y="211" width="50" height="22" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="495.0" y="226" font-size="11" fill="#f1efe8" text-anchor="middle">Done</text>
+  <rect x="526" y="211" width="56" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="554.0" y="226" font-size="11" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+  <ellipse cx="178" cy="61" rx="52" ry="17" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <text x="110" y="58" font-size="11.5" fill="#85b7eb" text-anchor="end">all or any</text>
+  <ellipse cx="293" cy="185" rx="78" ry="15" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <text x="110" y="189" font-size="11.5" fill="#85b7eb" text-anchor="end">point at it</text>
+  <text x="610" y="128" font-size="11.5" fill="#85b7eb" text-anchor="start">live, right now</text>
+  <ellipse cx="470" cy="124" rx="25" ry="48" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <text x="610" y="226" font-size="11.5" fill="#85b7eb" text-anchor="start">keep or forget</text>
+  <text x="110" y="226" font-size="11.5" fill="#85b7eb" text-anchor="end">the result</text>
+  <path d="M113 222 L133 222" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <ellipse cx="372" cy="222" rx="56" ry="17" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <path d="M372 260 L372 244" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="372" y="275" font-size="11.5" fill="#85b7eb" text-anchor="middle">see the result on an LED</text>
+</svg>

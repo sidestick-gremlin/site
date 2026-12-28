@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 134" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a master arm switch: off, the LED shows the mode's color; on, the LED is red. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="340" height="114" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="76" y="36" font-size="11.5" fill="#b4b2a9" text-anchor="middle">master arm</text>
+  <text x="76" y="114" font-size="12" fill="#f1efe8" text-anchor="middle" font-weight="600">off</text>
+  <rect x="64" y="50" width="24" height="46" rx="12" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="76" cy="84" r="9" fill="#6b6a66"/>
+  <path d="M120 73 L186 73" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <circle cx="240" cy="73" r="20" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="240" cy="73" r="12" fill="#7062eb" opacity="0.75"/>
+  <text x="240" y="36" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the LED</text>
+  <text x="240" y="114" font-size="12" fill="#f1efe8" text-anchor="middle" font-weight="600">the mode's color</text>
+  <rect x="370" y="10" width="340" height="114" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="436" y="36" font-size="11.5" fill="#b4b2a9" text-anchor="middle">master arm</text>
+  <text x="436" y="114" font-size="12" fill="#f1efe8" text-anchor="middle" font-weight="600">on</text>
+  <rect x="424" y="50" width="24" height="46" rx="12" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="436" cy="62" r="9" fill="#e5a03a"/>
+  <path d="M480 73 L546 73" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <circle cx="600" cy="73" r="33" fill="#ff4040" opacity="0.18"/>
+  <circle cx="600" cy="73" r="20" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="600" cy="73" r="12" fill="#ff4040" opacity="1"/>
+  <text x="600" y="36" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the LED</text>
+  <text x="600" y="114" font-size="12" fill="#f1efe8" text-anchor="middle" font-weight="600">red</text>
+</svg>

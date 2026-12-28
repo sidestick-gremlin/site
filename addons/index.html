@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SideStick: add-ons</title>
+<meta name="description" content="SideStick's add-ons: small programs, one per game, that let your controllers react to the game and drive it.">
+<!-- A marketing page until release, no download (owner, 2026-12-26). At release: the downloads, how to add one. -->
+<style>
+  :root {
+    --bg: #1b1b1b; --panel: #262626; --line: #3a3a3a; --text: #e6e6e6; --dim: #a0a0a0;
+    --teal: #1fbfa8; --green: #3ccf5a; --sky: #8cc8ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 56px; margin: 0; letter-spacing: -0.5px; }
+  .tagline { color: var(--teal); font-size: 22px; margin: 4px 0 20px; }
+  .lead { font-size: 19px; max-width: 760px; color: var(--text); }
+  h2 { font-size: 28px; margin: 72px 0 8px; }
+  h2 + p { color: var(--dim); max-width: 760px; margin-top: 0; }
+  .cta { display: inline-block; margin: 16px 8px 0 0; padding: 10px 18px; border: 1px solid var(--sky);
+         border-radius: 8px; color: var(--sky); text-decoration: none; }
+  .cta:hover { background: rgba(140, 200, 255, 0.08); }
+  a { color: var(--sky); }
+  footer { margin-top: 80px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: 15px; }
+  .back { color: var(--dim); text-decoration: none; }
+  .back:hover { color: var(--sky); }
+  .back + h1 { margin-top: 20px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 22px 26px; }
+  .card h3 { margin: 0 0 6px; font-size: 20px; }
+  .card p { margin: 0; color: var(--dim); }
+  .facts { color: var(--dim); font-size: 15px; margin-top: 20px; }
+  @media (max-width: 800px) { h1 { font-size: 42px; } main { padding-top: 32px; } .cards { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+
+<a class="back" href="../">← SideStick</a>
+<h1>Add-ons</h1>
+<p class="tagline">Only for the games you fly</p>
+<p class="lead">An add-on connects SideStick to one game: your controllers react to what happens in it and can drive it too.
+Take the ones for your games and leave the rest.</p>
+
+<h2>Microsoft Flight Simulator</h2>
+<p>The first add-on. It reads the aircraft you're flying and sends it your controls, with nothing to bind in the sim.</p>
+
+<div class="cards">
+  <section class="card">
+    <h3>Your cockpit shows the aircraft</h3>
+    <p>The gear, the flaps, the parking brake, the autopilot: your controllers' LEDs show them as they really are in the
+    sim, even when you moved them with the mouse. Need something else? Pick it from the sim's own variables.</p>
+  </section>
+  <section class="card">
+    <h3>Your controls fly it</h3>
+    <p>A button sends a command or sets a number: the flaps at 33 %, the brakes held at 60 %, the heading one step up. An
+    axis drives the throttle, the ailerons or a trim, with your own curve, deadzones and actions.</p>
+  </section>
+  <section class="card">
+    <h3>One profile, all your aircraft</h3>
+    <p>Keep one setup and say only what changes in a twin or a helicopter. Change aircraft: SideStick changes with
+    you.</p>
+  </section>
+  <section class="card">
+    <h3>Sequences that wait for the sim</h3>
+    <p>A macro can wait until the gear is really down before its next step. A lights sequence can too.</p>
+  </section>
+</div>
+<p class="facts">Tested on MSFS 2020. MSFS 2024 should work the same, not checked yet.</p>
+
+<h2>Only what you need</h2>
+<p>Each add-on is a separate download. It runs only while SideStick is on, for the profiles that use it. No game to
+connect? SideStick works without any.</p>
+
+<h2>When</h2>
+<p>Our testers fly with it today. It will be here to download when SideStick is released.</p>
+
+<footer>
+  Device makers, testers and curious pilots: <a href="mailto:sidestick@ktall.org">sidestick@ktall.org</a><br>
+  If you feel like helping me keep the lights on, there's a <a href="https://ko-fi.com/ktall">Ko-fi</a> and
+  <a href="https://github.com/sponsors/ktall">GitHub Sponsors</a>.
+</footer>
+
+</main>
+</body>
+</html>

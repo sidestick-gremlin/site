@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SideStick: SideStick your sims</title>
+<meta name="description" content="A joystick remapper for Windows, built for flight and space sims, with your controllers' LEDs at its heart.">
+<style>
+  :root {
+    --bg: #1b1b1b; --panel: #262626; --line: #3a3a3a; --text: #e6e6e6; --dim: #a0a0a0;
+    --teal: #1fbfa8; --green: #3ccf5a; --sky: #8cc8ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 56px; margin: 0; letter-spacing: -0.5px; }
+  .tagline { color: var(--teal); font-size: 22px; margin: 4px 0 20px; }
+  .lead { font-size: 19px; max-width: 760px; color: var(--text); }
+  h2 { font-size: 28px; margin: 72px 0 8px; }
+  h2 + p { color: var(--dim); max-width: 760px; margin-top: 0; }
+  figure { margin: 24px 0 0; }
+  figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  figcaption { color: var(--dim); font-size: 15px; margin-top: 10px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+  @media (max-width: 800px) { .pair { grid-template-columns: 1fr; } h1 { font-size: 42px; } }
+  .numbers { display: flex; gap: 40px; flex-wrap: wrap; margin-top: 24px; }
+  .numbers div { min-width: 180px; }
+  .numbers b { display: block; font-size: 34px; color: var(--green); }
+  .numbers span { color: var(--dim); font-size: 15px; }
+  .cta { display: inline-block; margin: 16px 8px 0 0; padding: 10px 18px; border: 1px solid var(--sky);
+         border-radius: 8px; color: var(--sky); text-decoration: none; }
+  .cta:hover { background: rgba(140, 200, 255, 0.08); }
+  a { color: var(--sky); }
+  footer { margin-top: 80px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>SideStick</h1>
+<p class="tagline">SideStick your sims</p>
+<p class="lead">A joystick remapper for Windows, built for flight and space sims. It reads your sticks, throttles,
+pedals and panels, applies your curves, zones, modes and conditions, then hands the result to the game in under
+2 ms. And it lights your controllers' LEDs from everything you do.</p>
+
+<figure>
+  <img src="img/1-editor.png" width="1280" height="800"
+       alt="SideStick's device view: a throttle's Rz axis with two zones, gears up and gears down">
+  <figcaption>A throttle axis with two zones: each one presses a button in the game, lights a joystick's LEDs and
+  triggers conditions. Mapping, lights and logic in one place.</figcaption>
+</figure>
+
+<h2>Your LEDs, at the heart of it</h2>
+<p>LEDs aren't a separate tool beside the mapping: lighting one is an action like any other. A button, a zone, a
+mode or a condition can light any LED on any of your devices, with colors, blinks and sequences.</p>
+<div class="pair">
+  <figure>
+    <img src="img/8-led-action.png" width="581" height="486"
+         alt="The LED action editor: a sequence of LED steps with waits, played while a zone is held">
+    <figcaption>A sequence on several devices' LEDs, played while the throttle sits in its zone.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/5-led-canvas.png" width="918" height="569"
+         alt="The LED setup: a throttle's LEDs placed on a canvas, named and grouped">
+    <figcaption>Every LED of your device, placed, named and grouped once. Click one: it blinks on the
+    device.</figcaption>
+  </figure>
+</div>
+
+<h2>Modes and conditions</h2>
+<p>Modes are layers: each one inherits from its parent and changes only what you change in it. Conditions make an
+action run only when you want it to: a switch held, a zone reached.</p>
+<div class="pair">
+  <figure>
+    <img src="img/2-modes.png" width="1068" height="363" alt="The mode tree: Default at the root, its child modes below">
+    <figcaption>A tree of modes, each with its own color, from Default down to Missiles.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/3-conditions.png" width="582" height="275" alt="The conditions editor: three conditions, any must be true">
+    <figcaption>A curve that applies only in the right zones, its state shown live.</figcaption>
+  </figure>
+</div>
+
+<h2>It talks to your simulator</h2>
+<p>Add-ons connect SideStick to a game, both ways. The first one is for Microsoft Flight Simulator 2020: your LEDs show the
+gear, the flaps or the autopilot as the aircraft has them. Your buttons and axes drive the aircraft, with nothing to
+bind in the sim.</p>
+<a class="cta" href="addons/">See the add-ons</a>
+
+<h2>It checks your setup with you</h2>
+<p>SideStick needs two free tools, vJoy and HidHide. Its doctor checks them, your devices and your LEDs, says what's
+wrong in plain words and walks you through the fix.</p>
+<figure>
+  <img src="img/6-doctor.png" width="764" height="604" alt="The doctor, all green: vJoy, HidHide, devices, LEDs">
+</figure>
+<p><b>And it keeps watching while you fly.</b> A stick that sends one reading far off and straight back is easy to
+miss and hard to prove. SideStick catches it as it happens, tells you in plain words and offers to filter it with one
+switch. Each device keeps a file: what was seen, what's being done about it, its last ten sessions. Here, a real
+stick, caught over two weeks of flights.</p>
+<figure>
+  <img src="img/9-health.png" width="622" height="713" alt="A device's health file: its Ry axis sends spikes, filtered since December 4, with the history of its last sessions">
+</figure>
+
+<h2>Light and fast</h2>
+<p>The engine runs on its own thread: the window can never slow your inputs down.</p>
+<div class="numbers">
+  <div><b>&lt; 2 ms</b><span>from your stick to the game</span></div>
+  <div><b>0.02 ms</b><span>of thinking per update</span></div>
+  <div><b>1,300</b><span>updates a second, four devices</span></div>
+</div>
+<figure>
+  <img src="img/status-bar.png" width="1280" height="50" alt="SideStick's status bar while On: updates per second, think time, CPU">
+</figure>
+
+<h2>Where it stands</h2>
+<p>SideStick is in testing with a small group of pilots, flying Star Citizen and Microsoft Flight Simulator. It
+drives the LEDs of Virpil's controllers and Sony's DualSense today, the Loupedeck Live's in the next build. More brands
+come after. It's built on the ideas of
+<a href="https://whitemagic.github.io/JoystickGremlin/">Joystick Gremlin</a> by WhiteMagic, the remapper that
+showed the way.</p>
+<a class="cta" href="guide/">Read the guide: how SideStick works</a>
+
+<footer>
+  Device makers, testers and curious pilots: <a href="mailto:sidestick@ktall.org">sidestick@ktall.org</a><br>
+  If you feel like helping me keep the lights on, there's a <a href="https://ko-fi.com/ktall">Ko-fi</a> and
+  <a href="https://github.com/sponsors/ktall">GitHub Sponsors</a>.
+</footer>
+
+</main>
+</body>
+</html>

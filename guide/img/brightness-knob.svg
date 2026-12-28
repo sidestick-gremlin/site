@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a knob's two buttons: Brightness up on the right turn, Brightness down on the left one. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="250" height="200" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <circle cx="135" cy="104" r="44" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1.8"/>
+  <line x1="135" y1="74" x2="135" y2="64" stroke="#f1efe8" stroke-width="3"/>
+  <path d="M108 52 A60 60 0 0 0 76 112" stroke="#85b7eb" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <path d="M162 52 A60 60 0 0 1 194 112" stroke="#85b7eb" stroke-width="2.4" fill="none" marker-end="url(#ah)"/>
+  <text x="52" y="152" font-size="11.5" fill="#f1efe8" text-anchor="middle">darker</text>
+  <text x="218" y="152" font-size="11.5" fill="#f1efe8" text-anchor="middle">brighter</text>
+  <text x="135" y="194" font-size="11" fill="#b4b2a9" text-anchor="middle">one click, one step</text>
+  <rect x="330" y="10" width="380" height="90" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="346" y="36" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Button 28</text>
+  <text x="694" y="36" font-size="11" fill="#888780" text-anchor="end">the knob, to the right</text>
+  <rect x="346" y="50" width="348" height="32" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="358" y="71" font-size="12" fill="#f1efe8" text-anchor="start">Brightness up</text>
+  <text x="682" y="71" font-size="11" fill="#888780" text-anchor="end">one step</text>
+  <rect x="330" y="120" width="380" height="90" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="346" y="146" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Button 27</text>
+  <text x="694" y="146" font-size="11" fill="#888780" text-anchor="end">the knob, to the left</text>
+  <rect x="346" y="160" width="348" height="32" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="358" y="181" font-size="12" fill="#f1efe8" text-anchor="start">Brightness down</text>
+  <text x="682" y="181" font-size="11" fill="#888780" text-anchor="end">one step</text>
+  <path d="M268 82 L322 58" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <path d="M268 138 L322 162" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+</svg>

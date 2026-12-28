@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: home, three devices, one not in the profile yet, its + circled; "Add all" above. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="680" height="230" rx="10" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="24" y="38" font-size="12.5" fill="#f1efe8" text-anchor="start">Profile</text>
+  <rect x="72" y="24" width="120" height="22" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="80" y="39" font-size="12" fill="#f1efe8" text-anchor="start">Star Citizen</text>
+  <rect x="200" y="24" width="52" height="22" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="226.0" y="39.0" font-size="12" fill="#f1efe8" text-anchor="middle">+ New</text>
+  <rect x="24" y="60" width="250" height="24" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="149.0" y="76.0" font-size="12" fill="#f1efe8" text-anchor="middle">Add all 3 devices to the profile</text>
+  <ellipse cx="149" cy="72" rx="134" ry="19" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <rect x="24" y="100" width="206" height="96" rx="6" fill="#2c2c2a" stroke="#7f77dd" stroke-width="1.2"/>
+  <text x="36" y="122" font-size="13" fill="#7f77dd" text-anchor="start">Left stick</text>
+  <text x="36" y="142" font-size="11" fill="#b4b2a9" text-anchor="start">6 axes · 35 buttons</text>
+  <text x="36" y="162" font-size="11" fill="#4cb05a" text-anchor="start">online</text>
+  <text x="74" y="162" font-size="11" fill="#f1efe8" text-anchor="start">· used</text>
+  <rect x="244" y="100" width="206" height="96" rx="6" fill="#2c2c2a" stroke="#1d9e75" stroke-width="1.2"/>
+  <text x="256" y="122" font-size="13" fill="#1d9e75" text-anchor="start">Throttle</text>
+  <text x="256" y="142" font-size="11" fill="#b4b2a9" text-anchor="start">7 axes · 55 buttons</text>
+  <text x="256" y="162" font-size="11" fill="#4cb05a" text-anchor="start">online</text>
+  <text x="294" y="162" font-size="11" fill="#f1efe8" text-anchor="start">· used</text>
+  <rect x="464" y="100" width="206" height="96" rx="6" fill="#262523" stroke="#888780" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="476" y="122" font-size="13" fill="#888780" text-anchor="start">Rudder pedals</text>
+  <text x="476" y="142" font-size="11" fill="#888780" text-anchor="start">3 axes</text>
+  <text x="476" y="162" font-size="11" fill="#888780" text-anchor="start">online · unused</text>
+  <circle cx="654" cy="116" r="9" fill="none" stroke="#22c55e" stroke-width="1.6"/>
+  <line x1="649" y1="116" x2="659" y2="116" stroke="#22c55e" stroke-width="1.6"/>
+  <line x1="654" y1="111" x2="654" y2="121" stroke="#22c55e" stroke-width="1.6"/>
+  <ellipse cx="654" cy="116" rx="17" ry="17" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="24" y="226" font-size="11.5" fill="#b4b2a9" text-anchor="start">profile drives nothing yet: use Pre-map</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: HidHide's Applications tab (v1.5.230.0), its + circled; then the file window, the path pasted, Open circled. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <text x="10" y="16" font-size="13" fill="#888780" text-anchor="start">1</text>
+  <rect x="10" y="24" width="350" height="296" rx="4" fill="#f3f3f3" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="20" y="42" font-size="11" fill="#1b1b1b" text-anchor="start">HidHide configuration client</text>
+  <rect x="20" y="54" width="70" height="20" rx="2" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="55" y="68" font-size="10" fill="#1b1b1b" text-anchor="middle" font-weight="600">Applications</text>
+  <rect x="90" y="56" width="52" height="18" rx="2" fill="#f3f3f3" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="116" y="69" font-size="10" fill="#555" text-anchor="middle">Devices</text>
+  <rect x="20" y="74" width="330" height="170" rx="0" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="26" y="90" font-size="8.5" fill="#1b1b1b" text-anchor="start">\Device\HarddiskVolume3\Program Files\Nefarius…\HidHideClient.exe</text>
+  <text x="26" y="104" font-size="8.5" fill="#1b1b1b" text-anchor="start">\Device\HarddiskVolume7\Games\SideStick\SideStick.exe</text>
+  <rect x="22" y="99" width="326" height="14" rx="0" fill="#cce4f7" stroke="none" stroke-width="1"/>
+  <text x="26" y="104" font-size="8.5" fill="#1b1b1b" text-anchor="start">\Device\HarddiskVolume7\Games\SideStick\SideStick.exe</text>
+  <rect x="20" y="256" width="10" height="10" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <text x="34" y="265" font-size="9" fill="#1b1b1b" text-anchor="start">Inverse application cloak</text>
+  <text x="20" y="290" font-size="8.5" fill="#444" text-anchor="start">List here the applications Hid Hide should allow to look</text>
+  <text x="20" y="302" font-size="8.5" fill="#444" text-anchor="start">through the cloak.</text>
+  <rect x="278" y="254" width="30" height="20" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="293.0" y="268.0" font-size="12" fill="#1b1b1b" text-anchor="middle">+</text>
+  <rect x="316" y="254" width="30" height="20" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="331.0" y="268.0" font-size="12" fill="#1b1b1b" text-anchor="middle">-</text>
+  <ellipse cx="293" cy="264" rx="22" ry="18" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="26" y="136" font-size="9.5" fill="#85b7eb" text-anchor="start">once added, SideStick shows here</text>
+  <path d="M368 172 L392 172" stroke="#85b7eb" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="400" y="16" font-size="13" fill="#888780" text-anchor="start">2</text>
+  <rect x="400" y="24" width="290" height="296" rx="4" fill="#f3f3f3" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="410" y="42" font-size="11" fill="#1b1b1b" text-anchor="start">Open</text>
+  <rect x="410" y="54" width="270" height="170" rx="0" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="422" y="76" font-size="11" fill="#1b1b1b" text-anchor="start">▸  Desktop</text>
+  <text x="422" y="98" font-size="11" fill="#1b1b1b" text-anchor="start">▸  Documents</text>
+  <text x="422" y="120" font-size="11" fill="#1b1b1b" text-anchor="start">▸  Games</text>
+  <text x="410" y="252" font-size="10.5" fill="#1b1b1b" text-anchor="start">File name:</text>
+  <rect x="470" y="240" width="210" height="20" rx="2" fill="#fff" stroke="#85b7eb" stroke-width="2"/>
+  <text x="476" y="254" font-size="9.5" fill="#1b1b1b" text-anchor="start">C:\Games\SideStick\SideStick.exe</text>
+  <text x="476" y="234" font-size="10" fill="#85b7eb" text-anchor="start">Ctrl+V</text>
+  <rect x="536" y="284" width="68" height="24" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="570.0" y="300.0" font-size="12" fill="#1b1b1b" text-anchor="middle">Open</text>
+  <rect x="612" y="284" width="68" height="24" rx="3" fill="#fdfdfd" stroke="#9a9a9a" stroke-width="1"/>
+  <text x="646.0" y="300.0" font-size="12" fill="#1b1b1b" text-anchor="middle">Cancel</text>
+  <ellipse cx="570" cy="296" rx="44" ry="20" fill="none" stroke="#85b7eb" stroke-width="3"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 224" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a mode as a sheet of tracing paper: Default, a blank sheet over it, the trigger written over. White: written there; tinted: seen through, as the app's list shows it. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <text x="14" y="18" font-size="12" fill="#b4b2a9" text-anchor="start">Default</text>
+  <rect x="14" y="34" width="196" height="140" rx="4" fill="#262523" stroke="#7062eb" stroke-width="1.5"/>
+  <text x="30" y="68" font-size="12" fill="#f1efe8" text-anchor="start">Trigger</text>
+  <text x="180" y="68" font-size="12" fill="#f1efe8" text-anchor="end">guns</text>
+  <text x="30" y="96" font-size="12" fill="#f1efe8" text-anchor="start">Button 2</text>
+  <text x="180" y="96" font-size="12" fill="#f1efe8" text-anchor="end">lights</text>
+  <text x="30" y="124" font-size="12" fill="#f1efe8" text-anchor="start">Button 3</text>
+  <text x="180" y="124" font-size="12" fill="#f1efe8" text-anchor="end">gear</text>
+  <text x="30" y="152" font-size="12" fill="#f1efe8" text-anchor="start">Button 4</text>
+  <text x="180" y="152" font-size="12" fill="#f1efe8" text-anchor="end">map</text>
+  <text x="254" y="18" font-size="12" fill="#b4b2a9" text-anchor="start">a blank sheet on top</text>
+  <rect x="254" y="34" width="196" height="140" rx="4" fill="#262523" stroke="#7062eb" stroke-width="1.5"/>
+  <rect x="268" y="48" width="196" height="140" rx="4" fill="#4a4452" stroke="#de52b4" stroke-width="1.5" fill-opacity="0.72"/>
+  <path d="M448 48 L464 64 H448 Z" fill="#6d5f74" stroke="#de52b4" stroke-width="1"/>
+  <text x="284" y="76" font-size="12" fill="#887fcd" text-anchor="start">Trigger</text>
+  <text x="434" y="76" font-size="12" fill="#887fcd" text-anchor="end">guns</text>
+  <text x="284" y="104" font-size="12" fill="#887fcd" text-anchor="start">Button 2</text>
+  <text x="434" y="104" font-size="12" fill="#887fcd" text-anchor="end">lights</text>
+  <text x="284" y="132" font-size="12" fill="#887fcd" text-anchor="start">Button 3</text>
+  <text x="434" y="132" font-size="12" fill="#887fcd" text-anchor="end">gear</text>
+  <text x="284" y="160" font-size="12" fill="#887fcd" text-anchor="start">Button 4</text>
+  <text x="434" y="160" font-size="12" fill="#887fcd" text-anchor="end">map</text>
+  <text x="494" y="18" font-size="12" fill="#b4b2a9" text-anchor="start">write on a part of it</text>
+  <rect x="494" y="34" width="196" height="140" rx="4" fill="#262523" stroke="#7062eb" stroke-width="1.5"/>
+  <rect x="508" y="48" width="196" height="140" rx="4" fill="#4a4452" stroke="#de52b4" stroke-width="1.5" fill-opacity="0.72"/>
+  <path d="M688 48 L704 64 H688 Z" fill="#6d5f74" stroke="#de52b4" stroke-width="1"/>
+  <text x="524" y="76" font-size="12" fill="#f1efe8" text-anchor="start">Trigger</text>
+  <text x="674" y="76" font-size="12" fill="#f1efe8" text-anchor="end" font-weight="600">missiles</text>
+  <text x="524" y="104" font-size="12" fill="#887fcd" text-anchor="start">Button 2</text>
+  <text x="674" y="104" font-size="12" fill="#887fcd" text-anchor="end">lights</text>
+  <text x="524" y="132" font-size="12" fill="#887fcd" text-anchor="start">Button 3</text>
+  <text x="674" y="132" font-size="12" fill="#887fcd" text-anchor="end">gear</text>
+  <text x="524" y="160" font-size="12" fill="#887fcd" text-anchor="start">Button 4</text>
+  <text x="674" y="160" font-size="12" fill="#887fcd" text-anchor="end">map</text>
+  <text x="14" y="212" font-size="11" fill="#888780" text-anchor="start">your buttons, as they are</text>
+  <text x="268" y="212" font-size="11" fill="#888780" text-anchor="start">you still see everything</text>
+  <text x="508" y="212" font-size="11" fill="#888780" text-anchor="start">the rest shows through</text>
+</svg>

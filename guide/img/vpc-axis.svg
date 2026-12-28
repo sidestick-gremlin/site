@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" font-family="Segoe UI, system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: VPC Configuration Tool's AXIS page (firmware VPC-JOY-20261027), simplified: the fields to set for SideStick circled. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="0" y="0" width="700" height="390" rx="6" fill="#ececec" stroke="none" stroke-width="1"/>
+  <rect x="4" y="4" width="692" height="20" rx="3" fill="#fff" stroke="#ccc" stroke-width="1"/>
+  <text x="12" y="18" font-size="10" fill="#222" text-anchor="start">VPC Configuration Tool [VPC-JOY-20261027] Connected to device [L-VPC Stick MT-50CM3]</text>
+  <rect x="4" y="26" width="692" height="360" rx="0" fill="#4b4b4b" stroke="none" stroke-width="1"/>
+  <rect x="10" y="32" width="300" height="58" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="16" y="46" font-size="9" fill="#4aa8ff" text-anchor="start" font-weight="600">L-VPC Stick MT-50CM3</text>
+  <text x="16" y="58" font-size="9" fill="#f0f0f0" text-anchor="start">R-VPC Stick WarBRD</text>
+  <text x="16" y="70" font-size="9" fill="#f0f0f0" text-anchor="start">VPC ACE-Torq Rudder</text>
+  <text x="16" y="82" font-size="9" fill="#f0f0f0" text-anchor="start">VPC VMAX Prime Throttle</text>
+  <rect x="318" y="32" width="110" height="26" rx="2" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="373" y="49" font-size="9.5" fill="#f0f0f0" text-anchor="middle" font-weight="600">LOAD VPC DEVICE</text>
+  <rect x="318" y="62" width="110" height="26" rx="2" fill="#2f9e44" stroke="none" stroke-width="1"/>
+  <text x="373" y="79" font-size="9.5" fill="#f0f0f0" text-anchor="middle" font-weight="600">SAVE VPC DEVICE</text>
+  <ellipse cx="373" cy="75" rx="66" ry="20" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="450" y="72" font-size="11" fill="#85b7eb" text-anchor="start">Last: writes it all into the device</text>
+  <rect x="10" y="98" width="62" height="50" rx="2" fill="#58a6f0" stroke="#9cc8f5" stroke-width="1"/>
+  <text x="41" y="128" font-size="10.5" fill="#f0f0f0" text-anchor="middle" font-weight="700">AXIS</text>
+  <rect x="10" y="154" width="62" height="50" rx="2" fill="#1f6fbf" stroke="#9cc8f5" stroke-width="1"/>
+  <text x="41" y="184" font-size="10.5" fill="#f0f0f0" text-anchor="middle" font-weight="700">BUTTON</text>
+  <rect x="10" y="210" width="62" height="50" rx="2" fill="#1f6fbf" stroke="#9cc8f5" stroke-width="1"/>
+  <text x="41" y="240" font-size="10.5" fill="#f0f0f0" text-anchor="middle" font-weight="700">LED</text>
+  <rect x="10" y="266" width="62" height="50" rx="2" fill="#1f6fbf" stroke="#9cc8f5" stroke-width="1"/>
+  <text x="41" y="296" font-size="10.5" fill="#f0f0f0" text-anchor="middle" font-weight="700">PROFILE</text>
+  <rect x="10" y="322" width="62" height="50" rx="2" fill="#1f6fbf" stroke="#9cc8f5" stroke-width="1"/>
+  <text x="41" y="352" font-size="10.5" fill="#f0f0f0" text-anchor="middle" font-weight="700">FIRMWARE</text>
+  <rect x="80" y="98" width="612" height="282" rx="2" fill="#535353" stroke="#6a6a6a" stroke-width="1"/>
+  <rect x="86" y="104" width="90" height="140" rx="1" fill="none" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="90" y="113" font-size="7.5" fill="#c8c8c8" text-anchor="start">Joystick logical (output)</text>
+  <text x="92" y="124" font-size="7.5" fill="#c8c8c8" text-anchor="start">Axis Name</text>
+  <rect x="132" y="115" width="36" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="136" y="124" font-size="8.5" fill="#f0f0f0" text-anchor="start">rX</text>
+  <rect x="180" y="104" width="96" height="140" rx="1" fill="none" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="184" y="113" font-size="7.5" fill="#c8c8c8" text-anchor="start">Axis source (input)</text>
+  <text x="186" y="124" font-size="7.5" fill="#c8c8c8" text-anchor="start">Type</text>
+  <rect x="232" y="115" width="40" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="186" y="140" font-size="7.5" fill="#c8c8c8" text-anchor="start">Main port</text>
+  <rect x="232" y="131" width="40" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="186" y="156" font-size="7.5" fill="#c8c8c8" text-anchor="start">Sub.Port</text>
+  <rect x="232" y="147" width="40" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="186" y="172" font-size="7.5" fill="#c8c8c8" text-anchor="start">Smoothing</text>
+  <rect x="232" y="163" width="40" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="236" y="172" font-size="8.5" fill="#f0f0f0" text-anchor="start">---</text>
+  <ellipse cx="240" cy="169" rx="40" ry="12" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <rect x="186" y="180" width="8" height="8" rx="2" fill="#1f1e1c" stroke="#b4b2a9" stroke-width="1"/>
+  <path d="M188.5 184.0 L189.36 185 L191.5 183" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <text x="198" y="187" font-size="7.5" fill="#c8c8c8" text-anchor="start">Inversion</text>
+  <text x="186" y="222" font-size="7.5" fill="#c8c8c8" text-anchor="start">Sensor input</text>
+  <rect x="232" y="213" width="40" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="236" y="222" font-size="8.5" fill="#f0f0f0" text-anchor="start">8000</text>
+  <rect x="280" y="104" width="190" height="140" rx="1" fill="none" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="284" y="113" font-size="7.5" fill="#c8c8c8" text-anchor="start">Axis math: Calibration/Deadzone/Curve</text>
+  <text x="290" y="122" font-size="7.5" fill="#c8c8c8" text-anchor="start">Calibration</text>
+  <rect x="340" y="113" width="110" height="12" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="344" y="122" font-size="8.5" fill="#f0f0f0" text-anchor="start">With center</text>
+  <text x="336" y="138" font-size="7.5" fill="#c8c8c8" text-anchor="start">Input</text>
+  <text x="378" y="138" font-size="7.5" fill="#c8c8c8" text-anchor="start">Output %</text>
+  <text x="420" y="138" font-size="7.5" fill="#c8c8c8" text-anchor="start">Deadzone %</text>
+  <rect x="288" y="144" width="40" height="14" rx="1" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="308" y="154" font-size="8.5" fill="#f0f0f0" text-anchor="middle">End</text>
+  <rect x="334" y="144" width="40" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="338" y="154" font-size="8.5" fill="#f0f0f0" text-anchor="start">13180</text>
+  <rect x="380" y="144" width="30" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="384" y="154" font-size="8.5" fill="#f0f0f0" text-anchor="start">100</text>
+  <rect x="424" y="144" width="32" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="428" y="154" font-size="8.5" fill="#f0f0f0" text-anchor="start">OFF</text>
+  <rect x="288" y="164" width="40" height="14" rx="1" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="308" y="174" font-size="8.5" fill="#f0f0f0" text-anchor="middle">Center</text>
+  <rect x="334" y="164" width="40" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="338" y="174" font-size="8.5" fill="#f0f0f0" text-anchor="start">8032</text>
+  <rect x="380" y="164" width="30" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="384" y="174" font-size="8.5" fill="#f0f0f0" text-anchor="start">50</text>
+  <rect x="424" y="164" width="32" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="428" y="174" font-size="8.5" fill="#f0f0f0" text-anchor="start">OFF</text>
+  <rect x="288" y="184" width="40" height="14" rx="1" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="308" y="194" font-size="8.5" fill="#f0f0f0" text-anchor="middle">Beg</text>
+  <rect x="334" y="184" width="40" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="338" y="194" font-size="8.5" fill="#f0f0f0" text-anchor="start">3048</text>
+  <rect x="380" y="184" width="30" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="384" y="194" font-size="8.5" fill="#f0f0f0" text-anchor="start">0</text>
+  <rect x="424" y="184" width="32" height="14" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="428" y="194" font-size="8.5" fill="#f0f0f0" text-anchor="start">OFF</text>
+  <rect x="419" y="140" width="42" height="62" rx="6" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="330" y="216" font-size="7.5" fill="#c8c8c8" text-anchor="start">Dynamical Deadband</text>
+  <rect x="424" y="207" width="32" height="13" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="428" y="217" font-size="8.5" fill="#f0f0f0" text-anchor="start">0.00</text>
+  <ellipse cx="440" cy="213" rx="24" ry="12" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="330" y="234" font-size="7.5" fill="#c8c8c8" text-anchor="start">Sensitivity curve</text>
+  <rect x="410" y="225" width="50" height="13" rx="0" fill="#2e2e2e" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="414" y="235" font-size="8.5" fill="#f0f0f0" text-anchor="start">Disabled</text>
+  <ellipse cx="435" cy="231" rx="32" ry="11" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <rect x="474" y="104" width="56" height="140" rx="1" fill="none" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="478" y="113" font-size="7.5" fill="#c8c8c8" text-anchor="start">Axis to button</text>
+  <rect x="480" y="116" width="8" height="8" rx="2" fill="#1f1e1c" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="492" y="123" font-size="8" fill="#c8c8c8" text-anchor="start">0%</text>
+  <rect x="480" y="130" width="8" height="8" rx="2" fill="#1f1e1c" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="492" y="137" font-size="8" fill="#c8c8c8" text-anchor="start">50%</text>
+  <rect x="480" y="144" width="8" height="8" rx="2" fill="#1f1e1c" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="492" y="151" font-size="8" fill="#c8c8c8" text-anchor="start">100%</text>
+  <rect x="480" y="158" width="8" height="8" rx="2" fill="#1f1e1c" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="492" y="165" font-size="8" fill="#c8c8c8" text-anchor="start">0-20%</text>
+  <rect x="480" y="172" width="8" height="8" rx="2" fill="#1f1e1c" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="492" y="179" font-size="8" fill="#c8c8c8" text-anchor="start">21-40%</text>
+  <rect x="534" y="104" width="152" height="140" rx="1" fill="none" stroke="#6a6a6a" stroke-width="1"/>
+  <text x="538" y="113" font-size="7.5" fill="#c8c8c8" text-anchor="start">Special functions</text>
+  <text x="540" y="124" font-size="7.5" fill="#c8c8c8" text-anchor="start">Function &quot;ZOOM&quot;</text>
+  <text x="540" y="138" font-size="7.5" fill="#c8c8c8" text-anchor="start">Function &quot;TRIM&quot;</text>
+  <rect x="86" y="250" width="600" height="96" rx="1" fill="#4f4f4f" stroke="#6a6a6a" stroke-width="1"/>
+  <line x1="386" y1="254" x2="386" y2="342" stroke="#3f8f3f" stroke-width="2"/>
+  <text x="386" y="296" font-size="14" fill="#3f8f3f" text-anchor="middle">Axis logical (output)</text>
+  <rect x="86" y="352" width="120" height="18" rx="1" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="146" y="364" font-size="8.5" fill="#f0f0f0" text-anchor="middle">Clear axis setup</text>
+  <rect x="420" y="352" width="80" height="18" rx="1" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="460" y="364" font-size="8.5" fill="#f0f0f0" text-anchor="middle">SAVE AND NEXT</text>
+  <rect x="506" y="352" width="80" height="18" rx="1" fill="#1f6fbf" stroke="none" stroke-width="1"/>
+  <text x="546" y="364" font-size="8.5" fill="#f0f0f0" text-anchor="middle">SAVE</text>
+  <rect x="592" y="352" width="90" height="18" rx="1" fill="#b51c1c" stroke="none" stroke-width="1"/>
+  <text x="637" y="364" font-size="8.5" fill="#f0f0f0" text-anchor="middle">CANCEL</text>
+</svg>

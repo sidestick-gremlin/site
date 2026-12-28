@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 296" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: "Make it an axis with another button…" on a button's line, then its window as it opens: "Up" filled, "Down" waiting for Ctrl + press, "Reset" optional. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <text x="10" y="16" font-size="13" fill="#888780" text-anchor="start">1</text>
+  <rect x="10" y="24" width="280" height="150" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <line x1="22" y1="36" x2="278" y2="36" stroke="#e5a03a" stroke-width="1.5"/>
+  <rect x="22" y="46" width="256" height="27" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="32" y="63" font-size="11.5" fill="#f1efe8" text-anchor="start">Button 27</text>
+  <rect x="22" y="80" width="256" height="27" rx="5" fill="#2c2c2a" stroke="#e5a03a" stroke-width="1"/>
+  <text x="32" y="97" font-size="11.5" fill="#f1efe8" text-anchor="start">Button 28</text>
+  <rect x="22" y="114" width="256" height="27" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="32" y="131" font-size="11.5" fill="#f1efe8" text-anchor="start">Button 29</text>
+  <text x="262" y="97" font-size="13" fill="#f1efe8" text-anchor="middle" font-weight="600">···</text>
+  <ellipse cx="262" cy="93" rx="16" ry="12" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <rect x="52" y="112" width="226" height="26" rx="5" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="62" y="129" font-size="11" fill="#f1efe8" text-anchor="start">Make it an axis with another button…</text>
+  <path d="M298 100 L326 100" stroke="#85b7eb" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+  <text x="336" y="16" font-size="13" fill="#888780" text-anchor="start">2</text>
+  <rect x="336" y="24" width="374" height="262" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="352" y="48" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">New axis from buttons</text>
+  <text x="352" y="76" font-size="11" fill="#888780" text-anchor="start">Name</text>
+  <rect x="406" y="60" width="168" height="24" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="416" y="76" font-size="11.5" fill="#f1efe8" text-anchor="start">Zoom</text>
+  <text x="352" y="106" font-size="11" fill="#888780" text-anchor="start">Up</text>
+  <rect x="406" y="90" width="168" height="24" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="416" y="106" font-size="11.5" fill="#f1efe8" text-anchor="start">Loupedeck · Button 28</text>
+  <circle cx="590" cy="102" r="5" fill="#e0524a" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="602" y="106" font-size="11" fill="#b4b2a9" text-anchor="start">✕</text>
+  <text x="352" y="136" font-size="11" fill="#888780" text-anchor="start">Down</text>
+  <rect x="406" y="120" width="168" height="24" rx="4" fill="#1f1e1c" stroke="#85b7eb" stroke-width="1.6"/>
+  <text x="416" y="136" font-size="11.5" fill="#888780" text-anchor="start">Not set</text>
+  <circle cx="590" cy="132" r="5" fill="#e0524a" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="602" y="136" font-size="11" fill="#b4b2a9" text-anchor="start">✕</text>
+  <text x="352" y="166" font-size="11" fill="#888780" text-anchor="start">Reset</text>
+  <rect x="406" y="150" width="168" height="24" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="416" y="166" font-size="11.5" fill="#888780" text-anchor="start">None</text>
+  <circle cx="590" cy="162" r="5" fill="#e0524a" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="602" y="166" font-size="11" fill="#b4b2a9" text-anchor="start">✕</text>
+  <text x="622" y="106" font-size="11" fill="#b4b2a9" text-anchor="start">there already</text>
+  <text x="622" y="136" font-size="11" fill="#85b7eb" text-anchor="start" font-weight="600">Ctrl + press</text>
+  <text x="622" y="166" font-size="11" fill="#b4b2a9" text-anchor="start">if you want</text>
+  <text x="352" y="204" font-size="11" fill="#888780" text-anchor="start">Step</text>
+  <text x="406" y="204" font-size="10.5" fill="#b4b2a9" text-anchor="start">Fine</text>
+  <line x1="434" y1="200" x2="566" y2="200" stroke="#6b6a66" stroke-width="4"/>
+  <circle cx="500" cy="200" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="574" y="204" font-size="10.5" fill="#b4b2a9" text-anchor="start">Coarse</text>
+  <text x="352" y="232" font-size="11" fill="#888780" text-anchor="start">Try it</text>
+  <line x1="406" y1="228" x2="616" y2="228" stroke="#6b6a66" stroke-width="5"/>
+  <line x1="511" y1="221" x2="511" y2="235" stroke="#888780" stroke-width="1.5"/>
+  <circle cx="511" cy="228" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="630" y="232" font-size="10.5" fill="#b4b2a9" text-anchor="start">0 %</text>
+  <rect x="586" y="254" width="48" height="20" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="610" y="268" font-size="11" fill="#888780" text-anchor="middle">Done</text>
+  <rect x="640" y="254" width="54" height="20" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="667" y="268" font-size="11" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+</svg>

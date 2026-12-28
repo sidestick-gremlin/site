@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 226" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the actions page, the gear at the right of "Modes" circled: it opens the same tree. Same modes and colors as modes-list.svg. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="700" height="206" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <rect x="22" y="22" width="3" height="16" rx="1" fill="#e5a03a"/>
+  <text x="32" y="34" font-size="11.5" fill="#b4b2a9" text-anchor="start"><tspan fill="#de52b4">Combat</tspan> › <tspan fill="#e5a03a">RIGHT stick</tspan></text>
+  <text x="24" y="69" font-size="11.5" fill="#f1efe8" text-anchor="start">Modes</text>
+  <text x="72" y="69" font-size="11.5" fill="#888780" text-anchor="start">Game states</text>
+  <g stroke="#b4b2a9" stroke-width="1.6" fill="none"><circle cx="172" cy="65" r="4.6"/><circle cx="172" cy="65" r="1.6"/><path d="M177.0 65.0 L179.4 65.0"/><path d="M175.5 68.5 L177.2 70.2"/><path d="M172.0 70.0 L172.0 72.4"/><path d="M168.5 68.5 L166.8 70.2"/><path d="M167.0 65.0 L164.6 65.0"/><path d="M168.5 61.5 L166.8 59.8"/><path d="M172.0 60.0 L172.0 57.6"/><path d="M175.5 61.5 L177.2 59.8"/></g>
+  <ellipse cx="172" cy="65" rx="18" ry="16" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
+  <circle cx="36" cy="96" r="3.5" fill="#7062eb"/>
+  <text x="46" y="100" font-size="11.5" fill="#f1efe8" text-anchor="start">Default</text>
+  <circle cx="48" cy="122" r="3.5" fill="#23bc9f"/>
+  <text x="58" y="126" font-size="11.5" fill="#f1efe8" text-anchor="start">Flight</text>
+  <rect x="27" y="138" width="150" height="20" rx="4" fill="#3a2834" stroke="#de52b4" stroke-width="1"/>
+  <circle cx="48" cy="148" r="3.5" fill="#de52b4"/>
+  <text x="58" y="152" font-size="11.5" fill="#de52b4" text-anchor="start">Combat</text>
+  <circle cx="60" cy="174" r="3.5" fill="#40c4d8"/>
+  <text x="70" y="178" font-size="11.5" fill="#f1efe8" text-anchor="start">Missiles</text>
+  <line x1="210" y1="54" x2="440" y2="54" stroke="#e5a03a" stroke-width="1.5"/>
+  <rect x="210" y="62" width="230" height="23" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="220" y="77.5" font-size="10.5" fill="#f1efe8" text-anchor="start">Button 22: vJoy 3 button 22 + 1 LED</text>
+  <rect x="210" y="91" width="230" height="23" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="220" y="106.5" font-size="10.5" fill="#887fcd" text-anchor="start">Button 23: vJoy 3 button 23</text>
+  <rect x="210" y="120" width="230" height="23" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="220" y="135.5" font-size="10.5" fill="#887fcd" text-anchor="start">Button 24: vJoy 3 button 24</text>
+  <rect x="210" y="149" width="230" height="23" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="220" y="164.5" font-size="10.5" fill="#f1efe8" text-anchor="start">Button 25: vJoy 3 button 25 + mode</text>
+  <rect x="210" y="178" width="230" height="23" rx="4" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="220" y="193.5" font-size="10.5" fill="#887fcd" text-anchor="start">Button 26: vJoy 3 button 26</text>
+  <text x="470" y="104" font-size="13" fill="#85b7eb" text-anchor="start">The gear by "Modes"</text>
+  <text x="470" y="123" font-size="13" fill="#85b7eb" text-anchor="start">opens the same tree,</text>
+  <text x="470" y="142" font-size="13" fill="#85b7eb" text-anchor="start">without going back home.</text>
+</svg>

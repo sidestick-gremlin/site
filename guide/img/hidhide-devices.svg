@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: HidHide's Devices tab (v1.5.230.0): your devices ticked, vJoy's not; "Enable device hiding" circled. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="40" y="10" width="440" height="310" rx="4" fill="#f3f3f3" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="50" y="28" font-size="11" fill="#1b1b1b" text-anchor="start">HidHide configuration client</text>
+  <rect x="50" y="42" width="70" height="18" rx="2" fill="#f3f3f3" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="85" y="55" font-size="10" fill="#555" text-anchor="middle">Applications</text>
+  <rect x="120" y="40" width="52" height="20" rx="2" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <text x="146" y="54" font-size="10" fill="#1b1b1b" text-anchor="middle" font-weight="600">Devices</text>
+  <rect x="50" y="60" width="420" height="180" rx="0" fill="#fff" stroke="#c8c8c8" stroke-width="1"/>
+  <rect x="56" y="70" width="11" height="11" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <circle cx="77" cy="76" r="4" fill="none" stroke="#bbb" stroke-width="1"/>
+  <text x="88" y="80" font-size="10" fill="#1b1b1b" text-anchor="start">Shaul Eizikovich vJoy - Virtual Joystick</text>
+  <rect x="56" y="88" width="11" height="11" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <circle cx="77" cy="94" r="4" fill="none" stroke="#bbb" stroke-width="1"/>
+  <text x="88" y="98" font-size="10" fill="#1b1b1b" text-anchor="start">Shaul Eizikovich vJoy - Virtual Joystick</text>
+  <rect x="56" y="106" width="11" height="11" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M58.5 111.5 L60.62 114 L64.5 109" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <rect x="73" y="109" width="8" height="7" rx="1" fill="#d33" stroke="none" stroke-width="1"/>
+  <path d="M74.5 109 v-2 a2.5 2.5 0 0 1 5 0 v2" fill="none" stroke="#d33" stroke-width="1.4"/>
+  <text x="88" y="116" font-size="10" fill="#1b1b1b" text-anchor="start">VIRPIL Controls 20261027 L-VPC Stick MT-50CM3</text>
+  <rect x="56" y="124" width="11" height="11" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M58.5 129.5 L60.62 132 L64.5 127" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <rect x="73" y="127" width="8" height="7" rx="1" fill="#d33" stroke="none" stroke-width="1"/>
+  <path d="M74.5 127 v-2 a2.5 2.5 0 0 1 5 0 v2" fill="none" stroke="#d33" stroke-width="1.4"/>
+  <text x="88" y="134" font-size="10" fill="#1b1b1b" text-anchor="start">VIRPIL Controls 20261027 VPC VMAX Prime Throttle</text>
+  <rect x="51" y="103" width="300" height="38" rx="9" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <rect x="50" y="250" width="10" height="10" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M52.5 255.0 L54.2 257 L57.5 253" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="64" y="259" font-size="9.5" fill="#1b1b1b" text-anchor="start">Filter-out disconnected</text>
+  <rect x="50" y="268" width="10" height="10" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M52.5 273.0 L54.2 275 L57.5 271" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="64" y="277" font-size="9.5" fill="#1b1b1b" text-anchor="start">Gaming devices only</text>
+  <rect x="50" y="286" width="10" height="10" rx="2" fill="#fff" stroke="#666" stroke-width="1"/>
+  <path d="M52.5 291.0 L54.2 293 L57.5 289" fill="none" stroke="#0067c0" stroke-width="2"/>
+  <text x="64" y="295" font-size="9.5" fill="#1b1b1b" text-anchor="start">Enable device hiding</text>
+  <ellipse cx="106" cy="291" rx="64" ry="14" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <text x="210" y="260" font-size="8.5" fill="#444" text-anchor="start">Select one or more devices and press Enable to control the</text>
+  <text x="210" y="272" font-size="8.5" fill="#444" text-anchor="start">cloaking. RE-CONNECT the devices afterwards for changes</text>
+  <text x="210" y="284" font-size="8.5" fill="#444" text-anchor="start">to take effect.</text>
+  <text x="498" y="74" font-size="12" fill="#888780" text-anchor="start">vJoy: never tick it,</text>
+  <text x="498" y="90" font-size="12" fill="#888780" text-anchor="start">it is what games</text>
+  <text x="498" y="106" font-size="12" fill="#888780" text-anchor="start">should see.</text>
+  <text x="498" y="140" font-size="12" fill="#888780" text-anchor="start">Your devices:</text>
+  <text x="498" y="156" font-size="12" fill="#888780" text-anchor="start">tick each one</text>
+  <text x="498" y="172" font-size="12" fill="#888780" text-anchor="start">your profile uses.</text>
+  <text x="498" y="280" font-size="12" fill="#888780" text-anchor="start">And this one, ticked.</text>
+</svg>

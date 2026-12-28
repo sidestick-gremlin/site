@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 156" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a lever outside its zone, then in it: the button it presses. The zone's color: theme.rs ZONE. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="340" height="136" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="34" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">Throttle</text>
+  <text x="334" y="34" font-size="11" fill="#888780" text-anchor="end">outside the zone</text>
+  <rect x="34" y="64" width="280" height="4" rx="2" fill="#444441"/>
+  <rect x="286.0" y="62" width="28.0" height="8" fill="#22b8cf" opacity="0.7"/>
+  <line x1="286.0" y1="62" x2="286.0" y2="76" stroke="#22b8cf" stroke-width="2"/>
+  <line x1="314.0" y1="62" x2="314.0" y2="76" stroke="#22b8cf" stroke-width="2"/>
+  <circle cx="188.0" cy="66" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="34" y="90" font-size="10" fill="#888780" text-anchor="start">idle</text>
+  <text x="314" y="90" font-size="10" fill="#888780" text-anchor="end">full</text>
+  <rect x="34" y="106" width="292" height="26" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="180" y="123" font-size="11.5" fill="#888780" text-anchor="middle">its button: released</text>
+  <rect x="370" y="10" width="340" height="136" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="386" y="34" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">Throttle</text>
+  <text x="694" y="34" font-size="11" fill="#888780" text-anchor="end">in the zone</text>
+  <rect x="394" y="64" width="280" height="4" rx="2" fill="#444441"/>
+  <rect x="642.0" y="58" width="36.0" height="16" rx="3" fill="#22b8cf" opacity="0.28"/>
+  <rect x="646.0" y="62" width="28.0" height="8" fill="#22b8cf" opacity="1"/>
+  <line x1="646.0" y1="62" x2="646.0" y2="76" stroke="#22b8cf" stroke-width="2"/>
+  <line x1="674.0" y1="62" x2="674.0" y2="76" stroke="#22b8cf" stroke-width="2"/>
+  <circle cx="660.0" cy="66" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="394" y="90" font-size="10" fill="#888780" text-anchor="start">idle</text>
+  <text x="674" y="90" font-size="10" fill="#888780" text-anchor="end">full</text>
+  <rect x="394" y="106" width="292" height="26" rx="5" fill="#1c3a40" stroke="#22b8cf" stroke-width="1"/>
+  <text x="540" y="123" font-size="11.5" fill="#f1efe8" text-anchor="middle">its button: pressed</text>
+</svg>

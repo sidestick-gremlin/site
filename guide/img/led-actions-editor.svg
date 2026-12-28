@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the LED window, one step: when it plays, the LED, its color, Show on the device, then Press again unticked. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="470" height="242" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="26" y="34" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">LEDs of Button 5</text>
+  <rect x="278" y="19" width="86" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="321.0" y="34.0" font-size="10.5" fill="#b4b2a9" text-anchor="middle">Load preset</text>
+  <rect x="370" y="19" width="98" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="419.0" y="34.0" font-size="10.5" fill="#b4b2a9" text-anchor="middle">Save as preset</text>
+  <rect x="24" y="52" width="444" height="92" rx="6" fill="none" stroke="#85b7eb" stroke-width="1.2"/>
+  <text x="36" y="73" font-size="11.5" fill="#b4b2a9" text-anchor="start" font-weight="600">Press</text>
+  <rect x="78" y="59" width="92" height="21" rx="5" fill="none" stroke="none" stroke-width="1"/>
+  <text x="124" y="73" font-size="10.5" fill="#f1efe8" text-anchor="middle">On each press</text>
+  <rect x="174" y="59" width="78" height="21" rx="5" fill="#55544f" stroke="none" stroke-width="1"/>
+  <text x="213.0" y="73.5" font-size="10.5" fill="#f1efe8" text-anchor="middle">While held</text>
+  <rect x="332" y="59" width="128" height="21" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <text x="396.0" y="73.5" font-size="10.5" fill="#f1efe8" text-anchor="middle">▶ Show on the device</text>
+  <line x1="34" y1="86" x2="458" y2="86" stroke="#3a3936" stroke-width="1"/>
+  <circle cx="42" cy="100" r="4" fill="#ff4040"/>
+  <rect x="56" y="90" width="92" height="20" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <text x="102.0" y="104.0" font-size="10.5" fill="#f1efe8" text-anchor="middle">Master arm</text>
+  <text x="162" y="104" font-size="11" fill="#f1efe8" text-anchor="start">red</text>
+  <rect x="34" y="117" width="70" height="20" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <text x="69.0" y="131.0" font-size="10.5" fill="#f1efe8" text-anchor="middle">Add LEDs</text>
+  <rect x="110" y="117" width="70" height="20" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <text x="145.0" y="131.0" font-size="10.5" fill="#f1efe8" text-anchor="middle">Add wait</text>
+  <rect x="24" y="152" width="444" height="56" rx="6" fill="none" stroke="#444441" stroke-width="1"/>
+  <rect x="36" y="163" width="11" height="11" rx="2" fill="none" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="54" y="173" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">Press again</text>
+  <text x="126" y="173" font-size="10.5" fill="#888780" text-anchor="start">· tick for a toggle</text>
+  <text x="36" y="196" font-size="10.5" fill="#888780" text-anchor="start">Empty: what's under shows</text>
+  <rect x="356" y="220" width="50" height="22" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="381.0" y="235.0" font-size="10.5" fill="#f1efe8" text-anchor="middle">Done</text>
+  <rect x="412" y="220" width="56" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="440.0" y="235.0" font-size="10.5" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+  <path d="M524 69 L486 69" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="534" y="60" font-size="11.5" fill="#85b7eb" text-anchor="start">when it plays and</text>
+  <text x="534" y="75" font-size="11.5" fill="#85b7eb" text-anchor="start">a try on your LEDs</text>
+  <path d="M524 100 L486 100" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="534" y="104" font-size="11.5" fill="#85b7eb" text-anchor="start">the LED, then its color</text>
+  <path d="M524 180 L486 180" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="534" y="178" font-size="11.5" fill="#85b7eb" text-anchor="start">for a push button:</text>
+  <text x="534" y="193" font-size="11.5" fill="#85b7eb" text-anchor="start">one press on, one off</text>
+</svg>

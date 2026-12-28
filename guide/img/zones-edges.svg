@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 192" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a zone's bar, larger: the dot is the axis now, what to drag, the value to double-click. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="700" height="172" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="34" font-size="12.5" fill="#f1efe8" text-anchor="start"><tspan fill="#888780">Zone</tspan>  Afterburner</text>
+  <rect x="50" y="92.8" width="620" height="6.4" rx="3.2" fill="#444441"/>
+  <rect x="422.0" y="89.6" width="124.0" height="12.8" fill="#22b8cf" opacity="0.7"/>
+  <line x1="422.0" y1="89.6" x2="422.0" y2="112.0" stroke="#22b8cf" stroke-width="2"/>
+  <line x1="546.0" y1="89.6" x2="546.0" y2="112.0" stroke="#22b8cf" stroke-width="2"/>
+  <text x="422" y="131.2" font-size="10" fill="#b4b2a9" text-anchor="middle">60</text>
+  <text x="546" y="131.2" font-size="10" fill="#b4b2a9" text-anchor="middle">80 %</text>
+  <circle cx="236.0" cy="96" r="7.2" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
+  <text x="236" y="62" font-size="11.5" fill="#85b7eb" text-anchor="middle">the axis now</text>
+  <path d="M236 68 L236 84" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="484.0" y="62" font-size="11.5" fill="#85b7eb" text-anchor="middle">drag the middle: move it</text>
+  <path d="M484.0 68 L484.0 84" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="390" y="154" font-size="11.5" fill="#85b7eb" text-anchor="end">drag an end: resize it</text>
+  <path d="M380 140 L416 110" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="584.0" y="154" font-size="11.5" fill="#85b7eb" text-anchor="start">double-click: type it</text>
+  <path d="M580.0 150 L564.0 137" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+</svg>

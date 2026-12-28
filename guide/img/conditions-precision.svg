@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 182" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the precision curve: two curves on one axis, the lower one with a condition, any of three inputs (a zone, another zone, a button) turns it on. A real setup, names changed. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <text x="10" y="16" font-size="12" fill="#888780" text-anchor="start">any of these</text>
+  <text x="326" y="16" font-size="12" fill="#888780" text-anchor="start">the axis</text>
+  <text x="576" y="16" font-size="12" fill="#888780" text-anchor="start">your stick</text>
+  <rect x="10" y="26" width="220" height="42" rx="5" fill="#262523" stroke="#262523" stroke-width="1"/>
+  <rect x="10" y="26" width="3" height="42" fill="#23bc9f"/>
+  <text x="24" y="44" font-size="10.5" fill="#888780" text-anchor="start">Throttle</text>
+  <text x="24" y="60" font-size="12" fill="#f1efe8" text-anchor="start">zone "Precision"</text>
+  <text x="218" y="52" font-size="11.5" fill="#e08a2e" text-anchor="end">false</text>
+  <path d="M230 47 H254 V99 H276" stroke="#6b6a66" stroke-width="1.2" fill="none"/>
+  <rect x="10" y="78" width="220" height="42" rx="5" fill="#262523" stroke="#262523" stroke-width="1"/>
+  <rect x="10" y="78" width="3" height="42" fill="#23bc9f"/>
+  <text x="24" y="96" font-size="10.5" fill="#888780" text-anchor="start">Throttle</text>
+  <text x="24" y="112" font-size="12" fill="#f1efe8" text-anchor="start">zone "Gear down"</text>
+  <text x="218" y="104" font-size="11.5" fill="#4cb05a" text-anchor="end">true</text>
+  <rect x="10" y="130" width="220" height="42" rx="5" fill="#262523" stroke="#262523" stroke-width="1"/>
+  <rect x="10" y="130" width="3" height="42" fill="#23bc9f"/>
+  <text x="24" y="148" font-size="10.5" fill="#888780" text-anchor="start">Throttle</text>
+  <text x="24" y="164" font-size="12" fill="#f1efe8" text-anchor="start">Button 50</text>
+  <text x="218" y="156" font-size="11.5" fill="#e08a2e" text-anchor="end">false</text>
+  <path d="M230 151 H254 V99 H276" stroke="#6b6a66" stroke-width="1.2" fill="none"/>
+  <path d="M230 99 H310" stroke="#4cb05a" stroke-width="2.2" fill="none"/>
+  <rect x="326" y="26" width="232" height="146" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <line x1="338" y1="38" x2="546" y2="38" stroke="#7062eb" stroke-width="1.5"/>
+  <text x="340" y="57" font-size="12.5" fill="#f1efe8" text-anchor="start">X axis</text>
+  <rect x="338" y="68" width="208" height="82" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="350" y="88" font-size="11.5" fill="#f1efe8" text-anchor="start">vJoy 1 X</text>
+  <text x="360" y="110" font-size="11.5" fill="#888780" text-anchor="start">preset "Flight"</text>
+  <rect x="354" y="119" width="146" height="22" rx="4" fill="none" stroke="#4cb05a" stroke-width="1.2"/>
+  <text x="360" y="134" font-size="11.5" fill="#f1efe8" text-anchor="start">preset "Precision"</text>
+  <path d="M508.5 125.5 H519.5 L515.4 130.5 V135 H512.6 V130.5 Z" fill="#4cb05a"/>
+  <text x="532" y="134" font-size="13" fill="#b4b2a9" text-anchor="middle">+</text>
+  <path d="M310 99 V130 H346" stroke="#4cb05a" stroke-width="2.2" fill="none"/>
+  <rect x="576" y="26" width="134" height="146" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <line x1="588" y1="99" x2="698" y2="99" stroke="#444441" stroke-width="1"/>
+  <line x1="643" y1="40" x2="643" y2="158" stroke="#444441" stroke-width="1"/>
+  <path d="M590.0 154.0 L592.6 150.7 L595.3 147.6 L598.0 144.5 L600.6 141.4 L603.2 138.4 L605.9 135.5 L608.5 132.7 L611.2 129.9 L613.9 127.1 L616.5 124.4 L619.1 121.8 L621.8 119.2 L624.5 116.6 L627.1 114.0 L629.8 111.5 L632.4 108.9 L635.0 106.4 L637.7 104.0 L640.4 101.5 L643.0 99.0 L645.6 96.5 L648.3 94.0 L651.0 91.6 L653.6 89.1 L656.2 86.5 L658.9 84.0 L661.5 81.4 L664.2 78.8 L666.9 76.2 L669.5 73.6 L672.1 70.9 L674.8 68.1 L677.5 65.3 L680.1 62.5 L682.8 59.6 L685.4 56.6 L688.0 53.5 L690.7 50.4 L693.4 47.3 L696.0 44.0" fill="none" stroke="#888780" stroke-width="2.2" stroke-dasharray="4 4"/>
+  <path d="M590.0 154.0 L592.6 146.9 L595.3 140.5 L598.0 134.7 L600.6 129.5 L603.2 124.9 L605.9 120.8 L608.5 117.2 L611.2 114.0 L613.9 111.3 L616.5 109.0 L619.1 107.0 L621.8 105.3 L624.5 103.9 L627.1 102.7 L629.8 101.8 L632.4 101.0 L635.0 100.4 L637.7 99.9 L640.4 99.4 L643.0 99.0 L645.6 98.6 L648.3 98.1 L651.0 97.6 L653.6 97.0 L656.2 96.2 L658.9 95.3 L661.5 94.1 L664.2 92.7 L666.9 91.0 L669.5 89.0 L672.1 86.7 L674.8 84.0 L677.5 80.8 L680.1 77.2 L682.8 73.1 L685.4 68.5 L688.0 63.3 L690.7 57.5 L693.4 51.1 L696.0 44.0" fill="none" stroke="#4cb05a" stroke-width="2.2"/>
+</svg>

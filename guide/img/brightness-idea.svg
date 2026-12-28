@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: one brightness: at 10, the Loupedeck and the DualSense are bright; at 2, both are darker. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="320" height="246" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="170" y="36" font-size="13" fill="#f1efe8" text-anchor="middle" font-weight="600">noon</text>
+  <circle cx="82" cy="60" r="3.78" fill="none" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="88.5" y1="60.0" x2="91.0" y2="60.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="86.6" y1="64.6" x2="88.4" y2="66.4" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="82.0" y1="66.5" x2="82.0" y2="69.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="77.4" y1="64.6" x2="75.6" y2="66.4" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="75.5" y1="60.0" x2="73.0" y2="60.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="77.4" y1="55.4" x2="75.6" y2="53.6" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="82.0" y1="53.5" x2="82.0" y2="51.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="86.6" y1="55.4" x2="88.4" y2="53.6" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="106" y1="60" x2="236" y2="60" stroke="#444441" stroke-width="4"/>
+  <line x1="106" y1="60" x2="236.0" y2="60" stroke="#b4b2a9" stroke-width="4"/>
+  <circle cx="236.0" cy="60" r="7" fill="#f1efe8" stroke="none" stroke-width="1"/>
+  <text x="256" y="64" font-size="12" fill="#f1efe8" text-anchor="middle">10</text>
+  <rect x="34" y="84" width="152" height="112" rx="8" fill="#0b0b0a" stroke="#444441" stroke-width="1"/>
+  <rect x="42" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="57.5" y="106" font-size="11" fill="#ffffff" text-anchor="middle">9</text>
+  <rect x="77" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="92.5" y="106" font-size="11" fill="#ffffff" text-anchor="middle">10</text>
+  <rect x="112" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="127.5" y="106" font-size="11" fill="#ffffff" text-anchor="middle">11</text>
+  <rect x="147" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="162.5" y="106" font-size="11" fill="#ffffff" text-anchor="middle">12</text>
+  <rect x="42" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="57.5" y="134" font-size="11" fill="#ffffff" text-anchor="middle">13</text>
+  <rect x="77" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="92.5" y="134" font-size="11" fill="#ffffff" text-anchor="middle">14</text>
+  <rect x="112" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="127.5" y="134" font-size="11" fill="#ffffff" text-anchor="middle">15</text>
+  <rect x="147" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="162.5" y="134" font-size="11" fill="#ffffff" text-anchor="middle">16</text>
+  <rect x="42" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="57.5" y="162" font-size="11" fill="#ffffff" text-anchor="middle">17</text>
+  <rect x="77" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="92.5" y="162" font-size="11" fill="#ffffff" text-anchor="middle">18</text>
+  <rect x="112" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="127.5" y="162" font-size="11" fill="#ffffff" text-anchor="middle">19</text>
+  <rect x="147" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#6e6e6a" stroke-width="1"/>
+  <text x="162.5" y="162" font-size="11" fill="#ffffff" text-anchor="middle">20</text>
+  <circle cx="54" cy="184" r="7" fill="#ff4040" stroke="none" stroke-width="1"/>
+  <circle cx="91" cy="184" r="7" fill="#ffaa00" stroke="none" stroke-width="1"/>
+  <circle cx="128" cy="184" r="7" fill="#3cdc5a" stroke="none" stroke-width="1"/>
+  <circle cx="165" cy="184" r="7" fill="#4696ff" stroke="none" stroke-width="1"/>
+  <text x="110" y="222" font-size="11" fill="#b4b2a9" text-anchor="middle">the Loupedeck</text>
+  <path d="M212 128 Q212 104 234 104 L286 104 Q308 104 308 128 L314 172 Q312 190 298 180 L284 158 L236 158 L222 180 Q208 190 206 172 Z" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1.4"/>
+  <rect x="238" y="111" width="44" height="22" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <rect x="232" y="110" width="4" height="24" rx="2" fill="#4696ff" stroke="none" stroke-width="1"/>
+  <rect x="284" y="110" width="4" height="24" rx="2" fill="#4696ff" stroke="none" stroke-width="1"/>
+  <circle cx="242" cy="147" r="6" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="278" cy="147" r="6" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="260" y="222" font-size="11" fill="#b4b2a9" text-anchor="middle">the DualSense</text>
+  <rect x="390" y="10" width="320" height="246" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="550" y="36" font-size="13" fill="#f1efe8" text-anchor="middle" font-weight="600">night</text>
+  <circle cx="462" cy="60" r="3.78" fill="none" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="468.5" y1="60.0" x2="471.0" y2="60.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="466.6" y1="64.6" x2="468.4" y2="66.4" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="462.0" y1="66.5" x2="462.0" y2="69.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="457.4" y1="64.6" x2="455.6" y2="66.4" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="455.5" y1="60.0" x2="453.0" y2="60.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="457.4" y1="55.4" x2="455.6" y2="53.6" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="462.0" y1="53.5" x2="462.0" y2="51.0" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="466.6" y1="55.4" x2="468.4" y2="53.6" stroke="#b4b2a9" stroke-width="1.6"/>
+  <line x1="486" y1="60" x2="616" y2="60" stroke="#444441" stroke-width="4"/>
+  <line x1="486" y1="60" x2="500.44444444444446" y2="60" stroke="#b4b2a9" stroke-width="4"/>
+  <circle cx="500.4" cy="60" r="7" fill="#f1efe8" stroke="none" stroke-width="1"/>
+  <text x="636" y="64" font-size="12" fill="#f1efe8" text-anchor="middle">2</text>
+  <rect x="414" y="84" width="152" height="112" rx="8" fill="#0b0b0a" stroke="#444441" stroke-width="1"/>
+  <rect x="422" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="437.5" y="106" font-size="11" fill="#4c4c4c" text-anchor="middle">9</text>
+  <rect x="457" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="472.5" y="106" font-size="11" fill="#4c4c4c" text-anchor="middle">10</text>
+  <rect x="492" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="507.5" y="106" font-size="11" fill="#4c4c4c" text-anchor="middle">11</text>
+  <rect x="527" y="90" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="542.5" y="106" font-size="11" fill="#4c4c4c" text-anchor="middle">12</text>
+  <rect x="422" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="437.5" y="134" font-size="11" fill="#4c4c4c" text-anchor="middle">13</text>
+  <rect x="457" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="472.5" y="134" font-size="11" fill="#4c4c4c" text-anchor="middle">14</text>
+  <rect x="492" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="507.5" y="134" font-size="11" fill="#4c4c4c" text-anchor="middle">15</text>
+  <rect x="527" y="118" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="542.5" y="134" font-size="11" fill="#4c4c4c" text-anchor="middle">16</text>
+  <rect x="422" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="437.5" y="162" font-size="11" fill="#4c4c4c" text-anchor="middle">17</text>
+  <rect x="457" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="472.5" y="162" font-size="11" fill="#4c4c4c" text-anchor="middle">18</text>
+  <rect x="492" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="507.5" y="162" font-size="11" fill="#4c4c4c" text-anchor="middle">19</text>
+  <rect x="527" y="146" width="31" height="24" rx="3" fill="#0b0b0a" stroke="#323230" stroke-width="1"/>
+  <text x="542.5" y="162" font-size="11" fill="#4c4c4c" text-anchor="middle">20</text>
+  <circle cx="434" cy="184" r="7" fill="#4c1313" stroke="none" stroke-width="1"/>
+  <circle cx="471" cy="184" r="7" fill="#4c3300" stroke="none" stroke-width="1"/>
+  <circle cx="508" cy="184" r="7" fill="#12421b" stroke="none" stroke-width="1"/>
+  <circle cx="545" cy="184" r="7" fill="#152d4c" stroke="none" stroke-width="1"/>
+  <text x="490" y="222" font-size="11" fill="#b4b2a9" text-anchor="middle">the Loupedeck</text>
+  <path d="M592 128 Q592 104 614 104 L666 104 Q688 104 688 128 L694 172 Q692 190 678 180 L664 158 L616 158 L602 180 Q588 190 586 172 Z" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1.4"/>
+  <rect x="618" y="111" width="44" height="22" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <rect x="612" y="110" width="4" height="24" rx="2" fill="#152d4c" stroke="none" stroke-width="1"/>
+  <rect x="664" y="110" width="4" height="24" rx="2" fill="#152d4c" stroke="none" stroke-width="1"/>
+  <circle cx="622" cy="147" r="6" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="658" cy="147" r="6" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="640" y="222" font-size="11" fill="#b4b2a9" text-anchor="middle">the DualSense</text>
+  <path d="M338 133 L380 133" stroke="#85b7eb" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+</svg>

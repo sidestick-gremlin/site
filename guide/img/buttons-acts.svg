@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 264" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the same tap then hold, and what the game gets with each "How it acts": held, toggle, the clicks, inverted. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="700" height="244" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <line x1="271.962" y1="26" x2="271.962" y2="244" stroke="#55544f" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="312.408" y1="26" x2="312.408" y2="244" stroke="#55544f" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="446.615" y1="26" x2="446.615" y2="244" stroke="#55544f" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="621.269" y1="26" x2="621.269" y2="244" stroke="#55544f" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="26" y="52" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">your finger</text>
+  <rect x="271.962" y="40" width="40.4462" height="15" fill="#e5a03a" opacity="0.35"/>
+  <rect x="446.615" y="40" width="174.654" height="15" fill="#e5a03a" opacity="0.35"/>
+  <path d="M226 55 H271.962 V40 H312.408 V55 H446.615 V40 H621.269 V55 H704" fill="none" stroke="#e5a03a" stroke-width="2"/>
+  <line x1="26" y1="64" x2="704" y2="64" stroke="#444441" stroke-width="1"/>
+  <text x="26" y="82" font-size="11.5" fill="#b4b2a9" text-anchor="start">held</text>
+  <rect x="271.962" y="70" width="40.4462" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="446.615" y="70" width="174.654" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M226 85 H271.962 V70 H312.408 V85 H446.615 V70 H621.269 V85 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="26" y="112" font-size="11.5" fill="#b4b2a9" text-anchor="start">toggle</text>
+  <rect x="271.962" y="100" width="174.654" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M226 115 H271.962 V100 H446.615 V115 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="26" y="142" font-size="11.5" fill="#b4b2a9" text-anchor="start">click on press</text>
+  <rect x="271.962" y="130" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="446.615" y="130" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M226 145 H271.962 V130 H288.508 V145 H446.615 V130 H463.162 V145 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="26" y="172" font-size="11.5" fill="#b4b2a9" text-anchor="start">click on release</text>
+  <rect x="312.408" y="160" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="621.269" y="160" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M226 175 H312.408 V160 H328.954 V175 H621.269 V160 H637.815 V175 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="26" y="202" font-size="11.5" fill="#b4b2a9" text-anchor="start">click on press and release</text>
+  <rect x="271.962" y="190" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="312.408" y="190" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="446.615" y="190" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="621.269" y="190" width="16.5462" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M226 205 H271.962 V190 H288.508 V205 H312.408 V190 H328.954 V205 H446.615 V190 H463.162 V205 H621.269 V190 H637.815 V205 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="26" y="232" font-size="11.5" fill="#b4b2a9" text-anchor="start">held, inverted</text>
+  <rect x="226" y="220" width="45.9615" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="312.408" y="220" width="134.208" height="15" fill="#6cc070" opacity="0.35"/>
+  <rect x="621.269" y="220" width="82.7308" height="15" fill="#6cc070" opacity="0.35"/>
+  <path d="M226 235 M226 220 H271.962 V235 H312.408 V220 H446.615 V235 H621.269 V220 H704" fill="none" stroke="#6cc070" stroke-width="2"/>
+  <text x="292.185" y="28" font-size="10.5" fill="#85b7eb" text-anchor="middle">tap</text>
+  <text x="533.942" y="28" font-size="10.5" fill="#85b7eb" text-anchor="middle">hold</text>
+</svg>

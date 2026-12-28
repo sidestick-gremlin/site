@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 140" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the bottom of the conditions window, "Now" false then true, its light on the device's LED. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="480" height="54" rx="8" fill="#2c2c2a" stroke="#6b6a66" stroke-width="0.8"/>
+  <text x="28" y="42" font-size="12" fill="#f1efe8" text-anchor="start">Now: <tspan fill="#e08a2e">false</tspan> <tspan fill="#b4b2a9">(any must be true)</tspan></text>
+  <rect x="222" y="26" width="100" height="23" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="236" cy="37.5" r="4" fill="#4cb05a"/>
+  <text x="278" y="42" font-size="11.5" fill="#f1efe8" text-anchor="middle">Light: green</text>
+  <rect x="356" y="26" width="52" height="23" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="382" y="42" font-size="11.5" fill="#f1efe8" text-anchor="middle">Done</text>
+  <rect x="414" y="26" width="60" height="23" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="444" y="42" font-size="11.5" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+  <path d="M502 37 H556" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <circle cx="588" cy="37" r="17" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="588" cy="37" r="10" fill="#444441"/>
+  <text x="622" y="41" font-size="11.5" fill="#888780" text-anchor="start">your LED: not lit</text>
+  <rect x="10" y="76" width="480" height="54" rx="8" fill="#2c2c2a" stroke="#6b6a66" stroke-width="0.8"/>
+  <text x="28" y="108" font-size="12" fill="#f1efe8" text-anchor="start">Now: <tspan fill="#4cb05a">true</tspan> <tspan fill="#b4b2a9">(any must be true)</tspan></text>
+  <rect x="222" y="92" width="100" height="23" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
+  <circle cx="236" cy="103.5" r="4" fill="#4cb05a"/>
+  <text x="278" y="108" font-size="11.5" fill="#f1efe8" text-anchor="middle">Light: green</text>
+  <rect x="356" y="92" width="52" height="23" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="382" y="108" font-size="11.5" fill="#f1efe8" text-anchor="middle">Done</text>
+  <rect x="414" y="92" width="60" height="23" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="444" y="108" font-size="11.5" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+  <path d="M502 103 H556" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <circle cx="588" cy="103" r="25" fill="#35e05a" opacity="0.18"/>
+  <circle cx="588" cy="103" r="17" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="588" cy="103" r="10" fill="#35e05a"/>
+  <text x="622" y="107" font-size="11.5" fill="#f1efe8" text-anchor="start">your LED: lit</text>
+</svg>

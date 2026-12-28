@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 206" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: a device's six LEDs in Default (all white), in Combat (the top row red, the rest from Default), in Missiles (one cyan, the rest from Combat and Default). Mode colors as in modes-switch.svg. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="200" height="186" rx="8" fill="#262523"/>
+  <text x="110" y="34" font-size="13" fill="#7062eb" text-anchor="middle" font-weight="600">Default</text>
+  <circle cx="56" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="56" cy="66" r="10" fill="#e8e6df"/>
+  <circle cx="110" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="110" cy="66" r="10" fill="#e8e6df"/>
+  <circle cx="164" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="164" cy="66" r="10" fill="#e8e6df"/>
+  <circle cx="56" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="56" cy="112" r="10" fill="#e8e6df"/>
+  <circle cx="110" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="110" cy="112" r="10" fill="#e8e6df"/>
+  <circle cx="164" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="164" cy="112" r="10" fill="#e8e6df"/>
+  <text x="110" y="160" font-size="11.5" fill="#f1efe8" text-anchor="middle">all white</text>
+  <path d="M216 89 L242 89" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <rect x="250" y="10" width="200" height="186" rx="8" fill="#262523"/>
+  <text x="350" y="34" font-size="13" fill="#de52b4" text-anchor="middle" font-weight="600">Combat</text>
+  <circle cx="296" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="296" cy="66" r="10" fill="#ff4040"/>
+  <circle cx="350" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="350" cy="66" r="10" fill="#ff4040"/>
+  <circle cx="404" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="404" cy="66" r="10" fill="#ff4040"/>
+  <circle cx="296" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="296" cy="112" r="10" fill="#e8e6df"/>
+  <circle cx="350" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="350" cy="112" r="10" fill="#e8e6df"/>
+  <circle cx="404" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="404" cy="112" r="10" fill="#e8e6df"/>
+  <text x="350" y="160" font-size="11.5" fill="#f1efe8" text-anchor="middle">the top row: its own</text>
+  <text x="350" y="178" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the rest: from Default</text>
+  <path d="M456 89 L482 89" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <rect x="490" y="10" width="200" height="186" rx="8" fill="#262523"/>
+  <text x="590" y="34" font-size="13" fill="#40c4d8" text-anchor="middle" font-weight="600">Missiles</text>
+  <circle cx="536" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="536" cy="66" r="10" fill="#22d3ee"/>
+  <circle cx="590" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="590" cy="66" r="10" fill="#ff4040"/>
+  <circle cx="644" cy="66" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="644" cy="66" r="10" fill="#ff4040"/>
+  <circle cx="536" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="536" cy="112" r="10" fill="#e8e6df"/>
+  <circle cx="590" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="590" cy="112" r="10" fill="#e8e6df"/>
+  <circle cx="644" cy="112" r="16" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1.5"/>
+  <circle cx="644" cy="112" r="10" fill="#e8e6df"/>
+  <text x="590" y="160" font-size="11.5" fill="#f1efe8" text-anchor="middle">the first one: its own</text>
+  <text x="590" y="178" font-size="11.5" fill="#b4b2a9" text-anchor="middle">the rest: from Combat, Default</text>
+</svg>

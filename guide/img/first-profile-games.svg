@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the "Games for …" dialog, a running game at the top, "Link" circled. Circles and arrows: style.html's hint color. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="90" y="10" width="520" height="280" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.6"/>
+  <text x="108" y="36" font-size="14" fill="#f1efe8" text-anchor="start" font-weight="600">Games for &quot;Star Citizen&quot;</text>
+  <text x="592" y="36" font-size="13" fill="#b4b2a9" text-anchor="end">✕</text>
+  <text x="108" y="56" font-size="11" fill="#888780" text-anchor="start">This profile takes over when one of these games comes to the front.</text>
+  <text x="108" y="84" font-size="10.5" fill="#888780" text-anchor="start" font-weight="600">LINKED</text>
+  <text x="108" y="104" font-size="11.5" fill="#b4b2a9" text-anchor="start">none yet</text>
+  <text x="108" y="134" font-size="10.5" fill="#888780" text-anchor="start" font-weight="600">ADD A GAME</text>
+  <text x="108" y="152" font-size="11" fill="#888780" text-anchor="start">Start the game, then pick it here. The list follows what&#x27;s running.</text>
+  <rect x="108" y="162" width="484" height="40" rx="5" fill="#262523" stroke="#85b7eb" stroke-width="1"/>
+  <text x="120" y="180" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">StarCitizen.exe</text>
+  <text x="232" y="180" font-size="11" fill="#888780" text-anchor="start">&quot;Star Citizen&quot; · RSI</text>
+  <text x="120" y="195" font-size="10.5" fill="#b4b2a9" text-anchor="start">C:\Games\StarCitizen\LIVE\Bin64</text>
+  <rect x="532" y="170" width="50" height="24" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <text x="557.0" y="186.0" font-size="12" fill="#f1efe8" text-anchor="middle">Link</text>
+  <ellipse cx="557" cy="182" rx="36" ry="19" fill="none" stroke="#85b7eb" stroke-width="3"/>
+  <rect x="108" y="210" width="484" height="30" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
+  <text x="120" y="229" font-size="11.5" fill="#b4b2a9" text-anchor="start">explorer.exe</text>
+  <rect x="108" y="252" width="92" height="24" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="0.8"/>
+  <text x="154.0" y="268.0" font-size="12" fill="#b4b2a9" text-anchor="middle">Show all (9)</text>
+  <rect x="206" y="252" width="130" height="24" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="0.8"/>
+  <text x="271.0" y="268.0" font-size="12" fill="#b4b2a9" text-anchor="middle">Browse for the exe…</text>
+  <rect x="342" y="252" width="140" height="24" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="0.8"/>
+  <text x="412.0" y="268.0" font-size="12" fill="#b4b2a9" text-anchor="middle">⏺ Watch the launch…</text>
+</svg>

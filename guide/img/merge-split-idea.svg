@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: two toe brakes merged into a rudder; a throttle split into forward and reverse. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="340" height="130" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="26" y="32" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Merge</text>
+  <rect x="26" y="46" width="112" height="30" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="82.0" y="65" font-size="11.5" fill="#f1efe8" text-anchor="middle">Left brake</text>
+  <rect x="26" y="92" width="112" height="30" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="82.0" y="111" font-size="11.5" fill="#f1efe8" text-anchor="middle">Right brake</text>
+  <path d="M138 61 H166 V107 H138 M166 84 H182" stroke="#6cc070" stroke-width="2" fill="none"/>
+  <path d="M182 84 L212 84" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <rect x="218" y="69" width="116" height="30" rx="5" fill="#2c2c2a" stroke="#6cc070" stroke-width="1"/>
+  <text x="276.0" y="88" font-size="11.5" fill="#f1efe8" text-anchor="middle">Rudder</text>
+  <rect x="370" y="10" width="340" height="130" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <text x="386" y="32" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Split</text>
+  <rect x="386" y="69" width="112" height="30" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="442.0" y="88" font-size="11.5" fill="#f1efe8" text-anchor="middle">Throttle</text>
+  <path d="M498 84 H526 M526 61 V107" stroke="#85b7eb" stroke-width="2" fill="none"/>
+  <path d="M526 61 L572 61" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <path d="M526 107 L572 107" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+  <rect x="578" y="46" width="116" height="30" rx="5" fill="#2c2c2a" stroke="#e8a33d" stroke-width="1"/>
+  <text x="636.0" y="65" font-size="11.5" fill="#f1efe8" text-anchor="middle">Forward</text>
+  <rect x="578" y="92" width="116" height="30" rx="5" fill="#2c2c2a" stroke="#22b8cf" stroke-width="1"/>
+  <text x="636.0" y="111" font-size="11.5" fill="#f1efe8" text-anchor="middle">Reverse</text>
+</svg>
