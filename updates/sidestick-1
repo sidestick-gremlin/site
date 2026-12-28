@@ -1,9 +1,29 @@
 untrusted comment: SideStick
-RUT2Z4QPV8Nsx2caRVN78Rh7k2fhZSWtkELp20iAHduRksYIkEVLdz3tMLaJMcEnRu4z4+D9ZPizU7ULX3RlZrh2ox9mG2e49wQ=
-trusted comment: timestamp:1798473628
-nyOxRNhQEIEq2HPj+rd7a9Mo+V8EKze/lScie5Nys3fX8caeCSpHyRLRuikhjAdS9cNanm/RXYvodj5PeWWSBA==
+RUT2Z4QPV8Nsx2BRqukd/HokaKQrqXpngMDBnv1rUOI9Hm8OQtr4fN40gIqQPOGB7imi2G/b4KrIshsK55weMoPB6bAHGl1NwQM=
+trusted comment: timestamp:1798488588
+RNH/7XVrupCPNIJByI+/6qkCwtF3THrePvRZvTxM0of3WLK5nPDeiPXHB9BOFeYDqxOpADfPrSaEtGLP6KIaBw==
 
 changes = """
+## SideStick 0.9.2 (2026-12-28)
+
+**The first add-on is out, for Microsoft Flight Simulator.** Your controllers' LEDs show the aircraft as it is and your controls fly it, with
+nothing to bind in the sim.
+
+### New
+
+- **Add-ons, from inside SideStick**: Settings (the cog) › Add-ons › **Add**. Updating or removing one is there too. Nothing is
+  installed by itself.
+- **"Check for updates"** looks for your add-ons too. An add-on made for a newer SideStick says so.
+- **A Loupedeck that another app holds** says so on its card, with what to do about it.
+
+### Fixed
+
+- **An update or a restore with SideStick's window minimized**: SideStick closed and didn't open again. If you update from 0.9.1 with the
+  window minimized, it comes back to the front for a moment, then the update goes on.
+- **SideStick opens on a PC without Microsoft's Visual C++ runtime**. Where that file was missing, it didn't open at all.
+
+What 0.9.0 says below about known bugs still holds, except that there's an add-on to download now.
+
 ## SideStick 0.9.1 (2026-12-28)
 
 **SideStick can now update itself.** This version is the last one to download by hand.
@@ -53,8 +73,8 @@ we've never seen. If something doesn't, the beetle at the top right ("Report") t
 What's coming next is on our roadmap: github.com/sidestick-gremlin/sidestick, `docs/ROADMAP.md`.
 """
 format = 1
-sha256 = "d8d92959cf49e0a85e4e5eb45126c69a496e1205719b64eb13277d521ae1444c"
-size = 14044345
-url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.1/SideStick-0.9.1.zip"
-version = "0.9.1"
+sha256 = "c9d129159f8196746dc4bd288a0572005fdd9a5494137d83f8c4bb4f9e525e27"
+size = 14172026
+url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.2/SideStick-0.9.2.zip"
+version = "0.9.2"
 what = "sidestick"
