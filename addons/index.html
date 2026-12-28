@@ -31,8 +31,10 @@
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 22px 26px; }
   .card h3 { margin: 0 0 6px; font-size: 20px; }
   .card p { margin: 0; color: var(--dim); }
-  .soon { font-size: 14px; font-weight: 600; color: #1b1b1b; background: var(--teal); border-radius: 6px; padding: 3px 10px;
-          vertical-align: middle; margin-left: 8px; }
+  .steps { max-width: 760px; padding-left: 24px; margin: 16px 0 0; }
+  .steps li { margin: 6px 0; }
+  .cta.main { background: var(--sky); color: #1b1b1b; font-weight: 600; }
+  .cta.main:hover { background: #a9d6ff; }
   .facts { color: var(--dim); font-size: 15px; margin-top: 20px; }
   @media (max-width: 800px) { h1 { font-size: 42px; } main { padding-top: 32px; } .cards { grid-template-columns: 1fr; } }
 </style>
@@ -46,7 +48,7 @@
 <p class="lead">An add-on connects SideStick to one game: your controllers react to what happens in it and can drive it too.
 Take the ones for your games and leave the rest.</p>
 
-<h2>Microsoft Flight Simulator <span class="soon">coming soon</span></h2>
+<h2>Microsoft Flight Simulator</h2>
 <p>The first add-on. It reads the aircraft you're flying and sends it your controls, with nothing to bind in the sim.</p>
 
 <div class="cards">
@@ -76,9 +78,22 @@ Take the ones for your games and leave the rest.</p>
 <p>Each add-on comes on its own. It runs only while SideStick is on, for the profiles that use it. No game to
 connect? SideStick works without any.</p>
 
-<h2>When</h2>
-<p>A little after SideStick 0.9. You'll add it from inside SideStick. Star Citizen comes next, through the game's official
-telemetry.</p>
+<h2 id="get">Get it</h2>
+<p>From inside SideStick, with no zip to find.</p>
+<ol class="steps">
+  <li>Switch off, then open <b>Settings</b> (the cog at the top right) › <b>Add-ons</b>.</li>
+  <li>Click <b>Add</b> beside MSFS. SideStick downloads it and puts it in place.</li>
+  <li>On home, click the green <b>+</b> on its card: it's in your profile.</li>
+</ol>
+<p>No <b>Add</b> there? <a href="../guide/updating.html">Update SideStick</a> first.</p>
+<a class="cta main" href="../guide/msfs.html">How to use it</a>
+
+<h2>By hand</h2>
+<p>For a PC without internet. Download the zip and don't unzip it: in SideStick, <b>Settings</b> › <b>Add-ons</b> ›
+<b>Add from a zip…</b>, then pick it.</p>
+<a class="cta" href="https://github.com/sidestick-gremlin/sidestick-msfs/releases/download/v0.9.1/sidestick-msfs-0.9.1.zip">Download the MSFS add-on</a>
+<h2>What's next</h2>
+<p>Star Citizen, through the game's official telemetry.</p>
 <a class="cta" href="../#get">Get SideStick</a>
 <a class="cta" href="https://github.com/sidestick-gremlin/sidestick/blob/main/docs/ROADMAP.md">What's coming</a>
 
