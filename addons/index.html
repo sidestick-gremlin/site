@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SideStick: add-ons</title>
 <meta name="description" content="SideStick's add-ons: small programs, one per game, that let your controllers react to the game and drive it.">
-<!-- A marketing page until release, no download (owner, 2026-12-26). At release: the downloads, how to add one. -->
 <style>
   :root {
     --bg: #1b1b1b; --panel: #262626; --line: #3a3a3a; --text: #e6e6e6; --dim: #a0a0a0;
@@ -32,6 +31,8 @@
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 22px 26px; }
   .card h3 { margin: 0 0 6px; font-size: 20px; }
   .card p { margin: 0; color: var(--dim); }
+  .soon { font-size: 14px; font-weight: 600; color: #1b1b1b; background: var(--teal); border-radius: 6px; padding: 3px 10px;
+          vertical-align: middle; margin-left: 8px; }
   .facts { color: var(--dim); font-size: 15px; margin-top: 20px; }
   @media (max-width: 800px) { h1 { font-size: 42px; } main { padding-top: 32px; } .cards { grid-template-columns: 1fr; } }
 </style>
@@ -45,7 +46,7 @@
 <p class="lead">An add-on connects SideStick to one game: your controllers react to what happens in it and can drive it too.
 Take the ones for your games and leave the rest.</p>
 
-<h2>Microsoft Flight Simulator</h2>
+<h2>Microsoft Flight Simulator <span class="soon">coming soon</span></h2>
 <p>The first add-on. It reads the aircraft you're flying and sends it your controls, with nothing to bind in the sim.</p>
 
 <div class="cards">
@@ -72,11 +73,14 @@ Take the ones for your games and leave the rest.</p>
 <p class="facts">Tested on MSFS 2020. MSFS 2024 should work the same, not checked yet.</p>
 
 <h2>Only what you need</h2>
-<p>Each add-on is a separate download. It runs only while SideStick is on, for the profiles that use it. No game to
+<p>Each add-on comes on its own. It runs only while SideStick is on, for the profiles that use it. No game to
 connect? SideStick works without any.</p>
 
 <h2>When</h2>
-<p>Our testers fly with it today. It will be here to download when SideStick is released.</p>
+<p>A little after SideStick 0.9. You'll add it from inside SideStick. Star Citizen comes next, through the game's official
+telemetry.</p>
+<a class="cta" href="../#get">Get SideStick</a>
+<a class="cta" href="https://github.com/sidestick-gremlin/sidestick/blob/main/docs/ROADMAP.md">What's coming</a>
 
 <footer>
   Device makers, testers and curious pilots: <a href="mailto:sidestick@ktall.org">sidestick@ktall.org</a><br>

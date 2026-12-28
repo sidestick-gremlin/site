@@ -30,6 +30,10 @@
   .numbers span { color: var(--dim); font-size: 15px; }
   .cta { display: inline-block; margin: 16px 8px 0 0; padding: 10px 18px; border: 1px solid var(--sky);
          border-radius: 8px; color: var(--sky); text-decoration: none; }
+  .cta.main { background: var(--sky); color: #1b1b1b; font-weight: 600; }
+  .cta.main:hover { background: #a9d6ff; }
+  main > p { max-width: 760px; }
+  .steps { padding-left: 22px; max-width: 760px; } .steps li { margin: 6px 0; }
   .cta:hover { background: rgba(140, 200, 255, 0.08); }
   a { color: var(--sky); }
   footer { margin-top: 80px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: 15px; }
@@ -43,6 +47,8 @@
 <p class="lead">A joystick remapper for Windows, built for flight and space sims. It reads your sticks, throttles,
 pedals and panels, applies your curves, zones, modes and conditions, then hands the result to the game in under
 2 ms. And it lights your controllers' LEDs from everything you do.</p>
+<a class="cta main" href="#get">Get SideStick 0.9</a>
+<a class="cta" href="guide/">Read the guide</a>
 
 <figure>
   <img src="img/1-editor.png" width="1280" height="800"
@@ -83,10 +89,15 @@ action run only when you want it to: a switch held, a zone reached.</p>
 </div>
 
 <h2>It talks to your simulator</h2>
-<p>Add-ons connect SideStick to a game, both ways. The first one is for Microsoft Flight Simulator 2020: your LEDs show the
-gear, the flaps or the autopilot as the aircraft has them. Your buttons and axes drive the aircraft, with nothing to
-bind in the sim.</p>
+<p>Add-ons connect SideStick to a game, both ways. The first one, for Microsoft Flight Simulator, is <b>coming soon</b>: your
+LEDs show the gear, the flaps or the autopilot as the aircraft has them. Your buttons and axes drive the aircraft, with
+nothing to bind in the sim.</p>
 <a class="cta" href="addons/">See the add-ons</a>
+
+<h2>A Loupedeck Live in the cockpit</h2>
+<p>Got one from a past life in photo or video editing? SideStick reads it as one more controller, without Loupedeck's
+software. Its 12 touch keys, 6 knobs and 8 round buttons are yours to map. Its two touch strips are axes. Its keys show a
+word, an axis's position or a number from your game.</p>
 
 <h2>It checks your setup with you</h2>
 <p>SideStick needs two free tools, vJoy and HidHide. Its doctor checks them, your devices and your LEDs, says what's
@@ -113,15 +124,29 @@ stick, caught over two weeks of flights.</p>
   <img src="img/status-bar.png" width="1280" height="50" alt="SideStick's status bar while On: updates per second, think time, CPU">
 </figure>
 
+<h2 id="get">Get SideStick</h2>
+<p>Version 0.9, for Windows 10 and 11. Free and open source.</p>
+<ol class="steps">
+  <li>Download the zip of the latest version.</li>
+  <li>Right-click it, "Extract All…", to any folder you like.</li>
+  <li>Double-click <b>SideStick.exe</b>. Nothing is installed.</li>
+</ol>
+<p>The doctor takes it from there. It helps you set up vJoy and HidHide, the two free tools SideStick needs. SideStick isn't
+signed, so Windows may warn you the first time: "More info", then "Run anyway".</p>
+<a class="cta main" href="https://github.com/sidestick-gremlin/sidestick/releases">Download from GitHub</a>
+<a class="cta" href="guide/">Read the guide</a>
+
 <h2>Where it stands</h2>
-<p>SideStick is in testing with a small group of pilots, flying Star Citizen and Microsoft Flight Simulator. It
-drives the LEDs of Virpil's controllers and Sony's DualSense today, the Loupedeck Live's in the next build. More brands
-come after. It's built on the ideas of
-<a href="https://whitemagic.github.io/JoystickGremlin/">Joystick Gremlin</a> by WhiteMagic, the remapper that
-showed the way.</p>
-<a class="cta" href="guide/">Read the guide: how SideStick works</a>
+<p>0.9 is the first public version. It works and it's young: it has flown for weeks on a few PCs, now it has to work on
+yours. It drives the LEDs of Virpil's controllers, Sony's DualSense and the Loupedeck Live today, more brands come
+after.</p>
+<a class="cta" href="https://github.com/sidestick-gremlin/sidestick/blob/main/docs/ROADMAP.md">What's coming</a>
+<a class="cta" href="https://github.com/sidestick-gremlin/sidestick">The code, on GitHub</a>
+<p>It's a re-imagining of <a href="https://whitemagic.github.io/JoystickGremlin/">Joystick Gremlin</a> by WhiteMagic, the
+remapper that showed the way.</p>
 
 <footer>
+  Something went wrong or missing? Tell us from the app ("Report") or <a href="https://github.com/sidestick-gremlin/sidestick/issues">on GitHub</a>.<br>
   Device makers, testers and curious pilots: <a href="mailto:sidestick@ktall.org">sidestick@ktall.org</a><br>
   If you feel like helping me keep the lights on, there's a <a href="https://ko-fi.com/ktall">Ko-fi</a> and
   <a href="https://github.com/sponsors/ktall">GitHub Sponsors</a>.
