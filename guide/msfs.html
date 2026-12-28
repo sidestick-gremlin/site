@@ -1469,19 +1469,16 @@ autopilot, the flaps, what kind of aircraft you fly. Your profile reacts to it l
 that shows the gear, a zone on the flaps, a different setup for each aircraft. It works with MSFS 2020; 2024 should
 work the same (not checked yet).</p>
 <h2 id="install">Installing it<a class="headerlink" href="#install" title="Permanent link">&para;</a></h2>
-<div class="admonition note">
-<p class="admonition-title">Coming soon</p>
-<p>This add-on isn't out yet: it comes out a little after SideStick 0.9.</p>
-</div>
-<p>The add-on is a download of its own, beside SideStick's: <code>sidestick-msfs-</code> and its version. Don't unzip it: switch off, then
-<strong>Settings</strong> (the cog at the top right) › <strong>Add-ons</strong> › <strong>Add from a zip…</strong> and pick it. Its card shows on home,
+<p>Switch off, then <strong>Settings</strong> (the cog at the top right) › <strong>Add-ons</strong> › <strong>Add</strong> beside MSFS. Its card shows on home,
 "Microsoft Flight Simulator telemetry", like a device's. Click its green <strong>+</strong> to add it to your profile.</p>
 <p>The add-on starts when you switch On and waits for the sim: the doctor's Add-ons line says "Waits for …" until the
 sim runs (see <a href="addons.html">Add-ons</a>).</p>
-<p><strong>When a new one comes</strong>, pick its zip the same way: SideStick updates it and keeps the controls you added
-(<a href="addons.html#add">Add-ons</a>).</p>
+<p><strong>When a new one comes</strong>, <a href="addons.html#update">update it</a> in the same place. A PC without internet: <a href="addons.html#zip">from its zip</a>.</p>
 <p><strong>"Can't find SimConnect"</strong>: the add-on talks to the sim through SimConnect, a file the sim installs. If it isn't where
 the add-on looks, click <strong>Find it…</strong> and point at <code>SimConnect.dll</code>. SideStick keeps that place.</p>
+<p><strong>If something's wrong</strong>, tell us with <a href="report.html">a report</a>. The add-on also writes down what the sim tells it and what it sends:
+<code>msfs.log</code> and <code>msfs-before.log</code>, its last two runs, in <code>%APPDATA%\SideStick\logs</code>. The name of your Windows folder is left out. They stay on your PC unless you
+attach them, which helps a lot on MSFS 2024: nobody has checked it yet.</p>
 <h2 id="more">Reading more of the sim<a class="headerlink" href="#more" title="Permanent link">&para;</a></h2>
 <p>The add-on's list has the basics. For anything else the sim knows, click its card, then <strong>+ Add…</strong> under its list: the
 name field lists the sim's variables by category, or finds one as you type a part of its name ("gear", "rpm"). Each
@@ -1525,6 +1522,13 @@ its card on home. Then <strong>+ Add</strong> lists it:</p>
 <p><strong>Unbind that axis in the sim first.</strong> When the same control is also bound in MSFS (a vJoy axis on the ailerons, say),
 the sim's binding wins and SideStick's axis seems to do nothing. In <strong>Controls</strong>, clear that binding: one or the other,
 never both.</p>
+<p><strong>Several names for one thing?</strong> The sim often has more than one: <code>FLAPS_SET</code> and <code>AXIS_FLAPS_SET</code>, three kinds of throttles (<code>THROTTLE_AXIS_SET_EX1</code>,
+<code>AXIS_THROTTLE_SET</code> and <code>THROTTLE_SET</code>, each with a 1 to 4 for a single engine). <strong>Add a control…</strong> has them all, as what each moves depends on the
+aircraft. Start with the ones in your menus: they worked best on the aircraft we tried. If one does nothing on yours, try its
+other name. For a button and an axis on the same thing, pick the same name: the axis then takes back when you move it.</p>
+<p><strong>The lever in the cockpit stays still?</strong> On some aircraft (the TBM 930) the throttles change the power but the lever only follows an axis
+bound in the sim. To see it move there, send your throttle to vJoy and bind that axis in MSFS instead. In that axis's editor, set <strong>Range</strong> to
+<strong>one-sided</strong>: at Off it then goes back to 0 %. Left centered, it goes back to the middle, which is half power.</p>
 <h2 id="waits">Waiting for the sim<a class="headerlink" href="#waits" title="Permanent link">&para;</a></h2>
 <p>A macro or an LED's list can wait for the sim: in its editor, the <strong>link</strong> at the end of a wait row picks what to wait for
 ("until Gear handle is down"). Its time counts only while the sim is closed or lost: paused or in its menus, the wait goes
