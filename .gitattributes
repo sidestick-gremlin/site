@@ -1,0 +1,2 @@
+# Signed files: every byte counts, never a line ending changed.
+updates/* -text

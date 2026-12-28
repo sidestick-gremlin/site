@@ -1,0 +1,60 @@
+untrusted comment: SideStick
+RUT2Z4QPV8Nsx2caRVN78Rh7k2fhZSWtkELp20iAHduRksYIkEVLdz3tMLaJMcEnRu4z4+D9ZPizU7ULX3RlZrh2ox9mG2e49wQ=
+trusted comment: timestamp:1798473628
+nyOxRNhQEIEq2HPj+rd7a9Mo+V8EKze/lScie5Nys3fX8caeCSpHyRLRuikhjAdS9cNanm/RXYvodj5PeWWSBA==
+
+changes = """
+## SideStick 0.9.1 (2026-12-28)
+
+**SideStick can now update itself.** This version is the last one to download by hand.
+
+### New
+
+- **A blue "Update to …" in the title bar** when a new version is out. Click it to read what's new, then update, wait or skip
+  that version. SideStick saves your profiles and settings, closes then opens again by itself, switched off.
+- **"Check for updates"** in Settings (the cog), for SideStick and the add-ons to come. "Check when SideStick starts" does
+  it for you: it's off until you tick it. Nothing is ever installed by itself.
+
+### Fixed
+
+- **A message that pops up while a tutorial tip dims the window** now waits for you: its time ran out behind the tip.
+
+What 0.9.0 says below about known bugs still holds.
+
+## SideStick 0.9.0 (2026-12-28)
+
+**The first public version.** SideStick has flown for weeks on a few PCs. Now it has to work on yours, with devices
+we've never seen. If something doesn't, the beetle at the top right ("Report") tells us.
+
+### Known bugs and limits
+
+- **The window's inside shakes while you resize it** by its edges. It settles as soon as you let go.
+- **The Loupedeck Live only**: the other Loupedecks aren't supported yet.
+- **The DualSense's LEDs work over USB only.** Over Bluetooth its LED page shows, but nothing lights up.
+- **A Virpil encoder can miss clicks when you turn it fast**: in Virpil's software, set its "encoder delay" to 20 ms or
+  none at all (it's 100 by default).
+- **A device renamed while SideStick is On** keeps its old name in the messages that pop up until you switch it off and
+  on again.
+- **A few settings can only be set in the profile file for now**, not in SideStick's window. If you miss one of them,
+  tell us: it helps us pick which comes first.
+  - A different soft center for each side of an axis (pitch up and pitch down, say).
+  - A zone or a merge that reads only one side of an axis.
+  - A profile's own copy of a preset shared with other profiles.
+- **The guide is in English only for now.**
+- **No add-on to download yet.** The first one, for Microsoft Flight Simulator, is coming soon.
+
+### Hunting
+
+- **The lowest brightness in a dark room**: we only tried it in daylight. Is the Loupedeck's screen too bright or too
+  dark to read at 1? Tell us.
+- **A Virpil mini-stick jumping to its end for a moment**, now and then (seen on a WarBRD's grip after firmware
+  `VPC-JOY-20261027`). Meanwhile SideStick can filter it: the stethoscope on the device's card.
+
+What's coming next is on our roadmap: github.com/sidestick-gremlin/sidestick, `docs/ROADMAP.md`.
+"""
+format = 1
+sha256 = "d8d92959cf49e0a85e4e5eb45126c69a496e1205719b64eb13277d521ae1444c"
+size = 14044345
+url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.1/SideStick-0.9.1.zip"
+version = "0.9.1"
+what = "sidestick"
