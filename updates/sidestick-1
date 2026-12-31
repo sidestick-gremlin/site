@@ -1,9 +1,51 @@
 untrusted comment: SideStick
-RUT2Z4QPV8Nsx2BRqukd/HokaKQrqXpngMDBnv1rUOI9Hm8OQtr4fN40gIqQPOGB7imi2G/b4KrIshsK55weMoPB6bAHGl1NwQM=
-trusted comment: timestamp:1798488588
-RNH/7XVrupCPNIJByI+/6qkCwtF3THrePvRZvTxM0of3WLK5nPDeiPXHB9BOFeYDqxOpADfPrSaEtGLP6KIaBw==
+RUT2Z4QPV8Nsx+DJyyJ9y1B7t8sWk2H0xxYWrLNqBKELztV7I+5qQgPbWWvoQ7Y1j0t0yCZ0HzzfXSXzd2b/bmoScZ3HIWamTQw=
+trusted comment: timestamp:1798752168
+JVe2rG1CHTEeEuyjc5QqPKreq3kmQErhOlu5GaP4twAehqrdFcmnnb1AUduxbRF5WmKQ52sGB/uZ1PhNn2rzDQ==
 
 changes = """
+## SideStick 0.9.3 (2027-01-01)
+
+**Your Loupedeck's keys light up and a knob can trim your stick.** A few things from 0.9.2 change with it: read these first.
+
+### Before you fly
+
+- **"Both added" is gone from the merges**: use the new Trim (below). A profile that had one opens without that merge: both axes do what they
+  did before you merged them. Check them before you fly.
+- **One "Screen" per key in each mode.** A key that had two shows only one now, with an orange line that names both. For a text that changes
+  with your game, one is enough: tick "While it's on" and type the second text there.
+- **A calibrated throttle goes to 0 % when you switch off** or lose its device. It went to the middle: half power. If its rest is in the
+  middle (a throttle with reverse, a knob), give it a rest zone there, in its calibration.
+- **A key's text is black or white now**, whichever reads best on its color. Its old background is kept, as its light. The conditions of a
+  "Screen" are gone, "While held" on a button too.
+- **An LED's steps no longer wait for the game**: "until the gear is down or 3 s" becomes 3 s. To follow the game, put the LED on what the game
+  says. Macros still wait for it.
+- **Going back to 0.9.2** isn't sure to work: it can't open a profile that uses the new trim or the new lights.
+
+### New
+
+- **Trim**: a knob or any spare axis moves where your stick rests, to hold the nose up without your hand. On the line of the axis's output,
+  the "+", then "Trim".
+- **The Loupedeck's 12 keys are LEDs**, as its round buttons: a mode's colors, a press or your game can light them.
+- **A key has three parts to light**, each on its own: the whole key, its number and a frame around it. The "Screen" window lists what lights
+  each one.
+- **A second text on a key**: another one at each press or while something is on in your game. A picture shows how the key will look.
+- **"This key"** in an LED action: the button's own light, on the Loupedeck. One preset then does for all its keys.
+- **Your game wins over a press** when both want the same LED, as long as the game says so.
+- **A key can show your trim**, "Trim 12 %". Every click of a knob shows, with a decimal when it's not a whole %.
+- **The pre-map's numbers are easier to read**: what each vJoy device holds is in sky blue. A lever that drives nothing on vJoy takes no
+  room there.
+
+### Fixed
+
+- **The Loupedeck's screen shows the right colors**: red looked orange, orange looked yellow. The words sit in the middle of the keys too.
+- **A profile that doesn't open** is in the list of profiles, in orange, and says why. Its name stays taken.
+- **A mistake in the file of your devices**, `bindings.toml`, no longer makes them all look unplugged. One message says where it is.
+- **"Inputs held"** blinks over your LEDs' colors: between two blinks you still see them.
+- **The start screen** stays 1.2 seconds at least, so you can read it.
+
+What 0.9.0 says below about known bugs still holds, except that there's an add-on to download now.
+
 ## SideStick 0.9.2 (2026-12-28)
 
 **The first add-on is out, for Microsoft Flight Simulator.** Your controllers' LEDs show the aircraft as it is and your controls fly it, with
@@ -73,8 +115,8 @@ we've never seen. If something doesn't, the beetle at the top right ("Report") t
 What's coming next is on our roadmap: github.com/sidestick-gremlin/sidestick, `docs/ROADMAP.md`.
 """
 format = 1
-sha256 = "c9d129159f8196746dc4bd288a0572005fdd9a5494137d83f8c4bb4f9e525e27"
-size = 14172026
-url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.2/SideStick-0.9.2.zip"
-version = "0.9.2"
+sha256 = "a6bbdb6629eac64b602ec1761986ad39c1a1df6ff8d898ecd562342e14f45084"
+size = 14418952
+url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.3/SideStick-0.9.3.zip"
+version = "0.9.3"
 what = "sidestick"
