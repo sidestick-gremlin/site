@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 244" font-family="system-ui, sans-serif">
-  <!-- Our own drawing (no screenshot), the guide: the three ways to combine, for a first axis at 70 % and a second at 30 %: 40 % to the first side, 70 %, 100 %. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 168" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the two ways to combine, for a first axis at 70 % and a second at 30 %: 40 % to the first side, 70 %. -->
   <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
   <rect x="10" y="10" width="700" height="70" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
   <text x="26" y="50" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">One each way</text>
@@ -40,23 +40,4 @@
   <rect x="446" y="125" width="168.0" height="6" rx="3" fill="#6cc070" opacity="0.9"/>
   <circle cx="614.0" cy="128" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
   <text x="446" y="148" font-size="10" fill="#888780" text-anchor="start">rest</text>
-  <rect x="10" y="166" width="700" height="70" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
-  <text x="26" y="206" font-size="12" fill="#f1efe8" text-anchor="start" font-weight="600">Both added</text>
-  <text x="196" y="182" font-size="10.5" fill="#888780" text-anchor="start">first</text>
-  <text x="366" y="182" font-size="10.5" fill="#b4b2a9" text-anchor="end">70 %</text>
-  <rect x="196" y="187" width="170" height="6" rx="3" fill="#444441" opacity="1"/>
-  <rect x="196" y="187" width="119.0" height="6" rx="3" fill="#b4b2a9" opacity="0.8"/>
-  <circle cx="315.0" cy="190" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
-  <text x="196" y="212" font-size="10.5" fill="#888780" text-anchor="start">second</text>
-  <text x="366" y="212" font-size="10.5" fill="#b4b2a9" text-anchor="end">30 %</text>
-  <rect x="196" y="217" width="170" height="6" rx="3" fill="#444441" opacity="1"/>
-  <rect x="196" y="217" width="51.0" height="6" rx="3" fill="#b4b2a9" opacity="0.8"/>
-  <circle cx="247.0" cy="220" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
-  <path d="M386 204 L424 204" stroke="#85b7eb" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
-  <text x="446" y="192" font-size="10.5" fill="#888780" text-anchor="start">the merge</text>
-  <text x="686" y="192" font-size="10.5" fill="#f1efe8" text-anchor="end">100 %</text>
-  <rect x="446" y="203" width="240" height="6" rx="3" fill="#444441" opacity="1"/>
-  <rect x="446" y="203" width="240.0" height="6" rx="3" fill="#6cc070" opacity="0.9"/>
-  <circle cx="686.0" cy="206" r="4.5" fill="#f1efe8" stroke="#1f1e1c" stroke-width="1.2"/>
-  <text x="446" y="226" font-size="10" fill="#888780" text-anchor="start">rest</text>
 </svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 182" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the same key three times, a speed on it: its background blue, then its number yellow, then a red frame around it. -->
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
+  <rect x="10" y="10" width="224" height="162" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <rect x="77" y="22" width="90" height="90" rx="4" fill="#1d4fa8" stroke="#6b6a66" stroke-width="1.2"/>
+  <text x="122.0" y="48" font-size="12" fill="#f1efe8" text-anchor="middle">Speed</text>
+  <text x="122.0" y="79" font-size="28" fill="#f1efe8" text-anchor="middle">240</text>
+  <text x="122.0" y="99" font-size="11" fill="#f1efe8" text-anchor="middle">knots</text>
+  <text x="122" y="136" font-size="12.5" fill="#f1efe8" text-anchor="middle" font-weight="600">Background</text>
+  <text x="122" y="156" font-size="11" fill="#b4b2a9" text-anchor="middle">the whole key</text>
+  <rect x="248" y="10" width="224" height="162" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <rect x="315" y="22" width="90" height="90" rx="4" fill="#0b0b0a" stroke="#6b6a66" stroke-width="1.2"/>
+  <text x="360.0" y="48" font-size="12" fill="#f1efe8" text-anchor="middle">Speed</text>
+  <text x="360.0" y="79" font-size="28" fill="#ffe000" text-anchor="middle">240</text>
+  <text x="360.0" y="99" font-size="11" fill="#f1efe8" text-anchor="middle">knots</text>
+  <text x="360" y="136" font-size="12.5" fill="#f1efe8" text-anchor="middle" font-weight="600">Data</text>
+  <text x="360" y="156" font-size="11" fill="#b4b2a9" text-anchor="middle">the number</text>
+  <rect x="486" y="10" width="224" height="162" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <rect x="553" y="22" width="90" height="90" rx="4" fill="#0b0b0a" stroke="#6b6a66" stroke-width="1.2"/>
+  <rect x="556" y="25" width="84" height="84" rx="2" fill="none" stroke="#ff4040" stroke-width="5"/>
+  <text x="598.0" y="48" font-size="12" fill="#f1efe8" text-anchor="middle">Speed</text>
+  <text x="598.0" y="79" font-size="28" fill="#f1efe8" text-anchor="middle">240</text>
+  <text x="598.0" y="99" font-size="11" fill="#f1efe8" text-anchor="middle">knots</text>
+  <text x="598" y="136" font-size="12.5" fill="#f1efe8" text-anchor="middle" font-weight="600">Ring</text>
+  <text x="598" y="156" font-size="11" fill="#b4b2a9" text-anchor="middle">a frame around it</text>
+</svg>

@@ -1021,6 +1021,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#loupedeck-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        On a Loupedeck's key
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#good-to-know" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1392,6 +1403,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#loupedeck-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        On a Loupedeck's key
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#good-to-know" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1431,7 +1453,7 @@ device's own.</p>
 <p><img alt="The LED window: when it plays, the LED, its color" src="img/led-actions-editor.svg" /></p>
 <ol>
 <li><strong>Click the LED's name</strong>: your device's LEDs open under it. A click on an LED or on a group's name adds it, another
-   click takes it out.</li>
+   click takes it out. On a Loupedeck's key or round button, it's "This key" to start with: its own light.</li>
 <li><strong>Click the color</strong> to pick another one. <strong>"Slow"</strong> and <strong>"Fast"</strong> make it blink.</li>
 <li><strong>Pick when it plays</strong>: "On each press" or "While held", just below.</li>
 <li><strong>"Show on the device"</strong> plays it on your LEDs right away, no need to switch on.</li>
@@ -1440,7 +1462,8 @@ device's own.</p>
 <p>Here is the same button, pressed twice, with a green LED:</p>
 <p><img alt="Two presses and the LED with each choice" src="img/led-actions-when.svg" /></p>
 <ul>
-<li><strong>While held</strong>: lit as long as the button is pressed. <strong>The one for a switch that stays on</strong>, like a master arm.</li>
+<li><strong>While held</strong>: lit as long as the button is pressed. <strong>The one for a switch that stays on</strong>, like a master arm. It's also
+  how a new LED on a game's state starts: green while the gear is down.</li>
 <li><strong>On each press</strong>: the press starts it and it doesn't stop when you let go. A single color stays lit for good: add a
   wait (below) or tick "Press again".</li>
 <li><strong>"Press again"</strong> ticked: one press lights it, the next one plays the second list. Leave that list empty to turn the
@@ -1455,6 +1478,11 @@ under it. After the last wait, it stays.</strong></p>
 it, so the LED goes back to what's under.</p>
 <p><strong>The LED shows what you pressed, not what the game did.</strong> If the game missed your press, the LED is wrong. With an
 <a href="addons.html">add-on</a> for your game, put the LED on what the game says instead: it follows the game, not your press.</p>
+<h2 id="loupedeck-key">On a Loupedeck's key<a class="headerlink" href="#loupedeck-key" title="Permanent link">&para;</a></h2>
+<p>A key has three parts to light, so there's one more click. The key first, then its part:</p>
+<p><img alt="The LED window: a click on the key, then on &quot;Ring&quot; under the LEDs" src="img/led-actions-key.svg" /></p>
+<p><strong>"Background"</strong> is the whole key, <strong>"Data"</strong> the number it shows and <strong>"Ring"</strong> a frame around it. Pick one or several.</p>
+<p>You can also start from the key: its "Screen" window <a href="loupedeck.html#light">lists all that lights it</a>.</p>
 <h2 id="good-to-know">Good to know<a class="headerlink" href="#good-to-know" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>To make an LED go out by itself, put a wait under it.</strong> Green, then a wait of 3 seconds: it's green for 3 seconds, then
@@ -1464,10 +1492,11 @@ it, so the LED goes back to what's under.</p>
 <li><strong>A group and one of its LEDs</strong> in the same action: the LED on its own wins. A red group with one white LED in it, for
   example.</li>
 <li><strong>The same steps on several buttons</strong>: "Save as preset", then "Load preset" on the others. A change to the preset
-  changes them all.</li>
+  changes them all. With "This key", each of the Loupedeck's keys lights its own.</li>
 <li><strong>An LED for a <a href="conditions.html#light">condition</a></strong> has its own button, "+ Light", in the condition's window.</li>
 <li><strong>Colors for a whole <a href="modes.html#leds">mode</a></strong>: that's its "LED layer", in the tree of modes.</li>
-<li><strong>Two things want the same LED?</strong> <a href="leds.html#led-order">What shows on an LED</a> has the order.</li>
+<li><strong>Two things want the same LED?</strong> What your game says wins over a button you pressed, as long as
+  it says so. <a href="leds.html#led-order">What shows on an LED</a> has the order.</li>
 </ul>
 
 

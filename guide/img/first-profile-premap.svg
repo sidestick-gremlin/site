@@ -27,13 +27,13 @@
   <text x="482" y="183" font-size="11.5" fill="#f1efe8" text-anchor="start">vJoy 3  ⌄</text>
   <rect x="78" y="212" width="176" height="44" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
   <text x="88" y="230" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">vJoy 1</text>
-  <text x="88" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes 6/8 · buttons 35/128</text>
+  <text x="88" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes <tspan fill="#85b7eb">6/8</tspan> · buttons <tspan fill="#85b7eb">35/128</tspan></text>
   <rect x="262" y="212" width="176" height="44" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
   <text x="272" y="230" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">vJoy 2</text>
-  <text x="272" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes 7/8 · buttons 55/127</text>
+  <text x="272" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes <tspan fill="#85b7eb">7/8</tspan> · buttons <tspan fill="#85b7eb">55/127</tspan></text>
   <rect x="446" y="212" width="176" height="44" rx="5" fill="#262523" stroke="#444441" stroke-width="1"/>
   <text x="456" y="230" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">vJoy 3</text>
-  <text x="456" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes 3/8 · buttons 0/126</text>
+  <text x="456" y="247" font-size="10.5" fill="#b4b2a9" text-anchor="start">axes <tspan fill="#85b7eb">3/8</tspan> · buttons <tspan fill="#85b7eb">0/126</tspan></text>
   <text x="78" y="292" font-size="11" fill="#888780" text-anchor="start">3 devices to map. Ctrl+Z undoes it all.</text>
   <rect x="408" y="276" width="96" height="24" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="0.8"/>
   <text x="456.0" y="292.0" font-size="12" fill="#b4b2a9" text-anchor="middle">Propose again</text>

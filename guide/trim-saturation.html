@@ -1408,13 +1408,18 @@
 <p>You need something to move them: <strong>any axis you don't use</strong> will do, a wheel, a slider or a small lever. None left? Make
 <a href="buttons-axis.html">an axis from buttons</a>. It's "the knob" below.</p>
 <h2 id="trim">Trim<a class="headerlink" href="#trim" title="Permanent link">&para;</a></h2>
-<p>A trim is a <a href="merge-split.html#merge">merge</a>: your stick and the knob, added.</p>
-<ol>
-<li>On the stick's axis, the <strong>"···"</strong>, then <strong>"Merge with another axis…"</strong>.</li>
-<li><strong>Hold Ctrl and move</strong> the knob: it fills the second line.</li>
-<li>Pick <strong>"Both added"</strong>, then "Done".</li>
-</ol>
-<p>The knob in its middle changes nothing. Turn it and the stick's rest moves with it.</p>
+<p>On the line of the axis's output, the <strong>"+"</strong>, then <strong>"Trim"</strong>:</p>
+<ul>
+<li><strong>Moved by</strong>: hold Ctrl and move the knob.</li>
+<li><strong>Maximum</strong>: how far it goes. With ± 30 %, the knob all the way up adds 30 %, all the way down it takes 30 % away.</li>
+<li><strong>Inverted</strong>: for a knob that turns the wrong way.</li>
+</ul>
+<p>The knob in its middle changes nothing. Turn it: the whole line moves on the graph and the stick's rest with it. Your curve and its
+deadzone stay under your hand.</p>
+<p><strong>One knob trims one axis</strong>: pitch and roll need a knob each.</p>
+<p><strong>A slider with no click in its middle</strong> is hard to put back exactly there, so the stick you let go is a little off. Give it a
+rest zone in the middle, in its <a href="devices.html#tweaking-the-results">calibration</a>.</p>
+<p><strong>On a Loupedeck</strong>, a key can <a href="loupedeck.html#trim">show how much trim there is</a>.</p>
 <h2 id="saturation">Saturation<a class="headerlink" href="#saturation" title="Permanent link">&para;</a></h2>
 <p>On the line of the axis's output, the <strong>"+"</strong>, then <strong>"Saturation"</strong>:</p>
 <p><img alt="The &quot;+&quot; on the output's line, then the saturation's window" src="img/saturation-window.svg" /></p>
@@ -1435,8 +1440,9 @@ With saturation you choose how much. Take the one that suits you or both.</p>
 <h2 id="good-to-know">Good to know<a class="headerlink" href="#good-to-know" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong><a href="zones.html">Zones</a> don't follow the saturation</strong>: a zone at 90 % of your throttle stays at 90 % of the lever.</li>
-<li><strong>An output limit still holds</strong>: with a limit of 80 %, saturation never goes over it.</li>
-<li><strong>The knob's device unplugged?</strong> The saturation goes away and your axis is back to its curve alone.</li>
+<li><strong>An output limit still holds</strong>: with a limit of 80 %, neither goes over it.</li>
+<li><strong>Both on one axis?</strong> Yes. The saturation never makes the trim smaller.</li>
+<li><strong>The knob's device unplugged?</strong> Its trim or its saturation goes away and your axis is back to its curve alone.</li>
 </ul>
 
 

@@ -1,49 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" font-family="system-ui, sans-serif">
-  <!-- Our own drawing (no screenshot), the guide: the Screen window on a key: its picture, Show on, the text, the two colors and the blink, when it shows. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 342" font-family="system-ui, sans-serif">
+  <!-- Our own drawing (no screenshot), the guide: the Screen's window on a key: Show on, the key's picture with its text under it, the box for a second text, the lists of what lights it. -->
   <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
-  <rect x="10" y="10" width="500" height="270" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
+  <rect x="10" y="10" width="500" height="322" rx="8" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="0.8"/>
   <text x="26" y="34" font-size="12.5" fill="#f1efe8" text-anchor="start" font-weight="600">Screen, on Button 12</text>
-  <rect x="26" y="52" width="120" height="120" rx="0" fill="#1d4fa8" stroke="#444441" stroke-width="1"/>
-  <text x="86" y="106" font-size="25" fill="#f1efe8" text-anchor="middle">Landing</text>
-  <text x="86" y="136" font-size="25" fill="#f1efe8" text-anchor="middle">lights</text>
-  <text x="26" y="190" font-size="10.5" fill="#888780" text-anchor="start">The colors swap while</text>
-  <text x="26" y="204" font-size="10.5" fill="#888780" text-anchor="start">your finger is on it.</text>
-  <text x="172" y="62" font-size="10.5" fill="#888780" text-anchor="start">Show on</text>
-  <rect x="172" y="68" width="300" height="24" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
-  <text x="182" y="84" font-size="11.5" fill="#f1efe8" text-anchor="start">Loupedeck Live · Button 12</text>
-  <circle cx="484" cy="80" r="5" fill="#e0524a" stroke="#1f1e1c" stroke-width="1.2"/>
-  <text x="172" y="112" font-size="10.5" fill="#888780" text-anchor="start">Text</text>
-  <rect x="172" y="118" width="322" height="40" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
-  <text x="182" y="134" font-size="11.5" fill="#f1efe8" text-anchor="start">Landing</text>
-  <text x="182" y="150" font-size="11.5" fill="#f1efe8" text-anchor="start">lights</text>
-  <text x="172" y="180" font-size="10.5" fill="#888780" text-anchor="start">Text color</text>
-  <rect x="172" y="186" width="104" height="22" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
-  <rect x="180" y="191" width="12" height="12" rx="3" fill="none" stroke="#b4b2a9" stroke-width="1"/>
-  <text x="198" y="201" font-size="10.5" fill="#f1efe8" text-anchor="start">what's under ▾</text>
-  <text x="286" y="180" font-size="10.5" fill="#888780" text-anchor="start">Background</text>
-  <rect x="286" y="186" width="100" height="22" rx="5" fill="#2c2c2a" stroke="#6b6a66" stroke-width="1"/>
-  <rect x="294" y="191" width="12" height="12" rx="3" fill="#1d4fa8" stroke="#b4b2a9" stroke-width="1"/>
-  <text x="312" y="201" font-size="10.5" fill="#f1efe8" text-anchor="start">medium blue ▾</text>
-  <text x="396" y="180" font-size="10.5" fill="#888780" text-anchor="start">Blink</text>
-  <rect x="396" y="186" width="98" height="22" rx="5" fill="none" stroke="#444441" stroke-width="1"/>
-  <rect x="397" y="187" width="28" height="20" rx="4" fill="#55544f" stroke="none" stroke-width="1"/>
-  <text x="411" y="201" font-size="10.5" fill="#f1efe8" text-anchor="middle">no</text>
-  <text x="444" y="201" font-size="10.5" fill="#b4b2a9" text-anchor="middle">slow</text>
-  <text x="476" y="201" font-size="10.5" fill="#b4b2a9" text-anchor="middle">fast</text>
-  <text x="172" y="228" font-size="10.5" fill="#888780" text-anchor="start">Shows</text>
-  <rect x="172" y="234" width="130" height="22" rx="5" fill="none" stroke="#444441" stroke-width="1"/>
-  <rect x="173" y="235" width="56" height="20" rx="4" fill="#55544f" stroke="none" stroke-width="1"/>
-  <text x="201" y="249" font-size="10.5" fill="#f1efe8" text-anchor="middle">Always</text>
-  <text x="265" y="249" font-size="10.5" fill="#b4b2a9" text-anchor="middle">While held</text>
-  <rect x="384" y="246" width="50" height="22" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="1"/>
-  <text x="409" y="261" font-size="10.5" fill="#f1efe8" text-anchor="middle">Done</text>
-  <rect x="440" y="246" width="56" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
-  <text x="468" y="261" font-size="10.5" fill="#b4b2a9" text-anchor="middle">Cancel</text>
-  <path d="M556 80 L502 80" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
-  <text x="564" y="76" font-size="11.5" fill="#85b7eb" text-anchor="start">this key already</text>
-  <text x="564" y="91" font-size="11.5" fill="#85b7eb" text-anchor="start">or pick another</text>
-  <path d="M556 138 L502 138" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
-  <text x="564" y="142" font-size="11.5" fill="#85b7eb" text-anchor="start">your text</text>
-  <path d="M556 197 L502 197" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
-  <text x="564" y="201" font-size="11.5" fill="#85b7eb" text-anchor="start">its colors</text>
+  <text x="26" y="58" font-size="10.5" fill="#888780" text-anchor="start">Show on</text>
+  <rect x="26" y="64" width="434" height="24" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="36" y="80" font-size="11.5" fill="#f1efe8" text-anchor="start">Loupedeck Live · Button 12</text>
+  <text x="446" y="80" font-size="11" fill="#b4b2a9" text-anchor="middle">▾</text>
+  <circle cx="478" cy="76" r="5" fill="#e0524a" stroke="#1f1e1c" stroke-width="1.2"/>
+  <rect x="26" y="106" width="112" height="112" rx="0" fill="#000" stroke="#444441" stroke-width="1"/>
+  <text x="82" y="155" font-size="25" fill="#f1efe8" text-anchor="middle">Landing</text>
+  <text x="82" y="185" font-size="25" fill="#f1efe8" text-anchor="middle">lights</text>
+  <rect x="26" y="224" width="112" height="36" rx="4" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <text x="34" y="239" font-size="11" fill="#f1efe8" text-anchor="start">Landing</text>
+  <text x="34" y="253" font-size="11" fill="#f1efe8" text-anchor="start">lights</text>
+  <rect x="26" y="272" width="11" height="11" rx="2" fill="none" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="44" y="282" font-size="11.5" fill="#f1efe8" text-anchor="start">Press again</text>
+  <text x="160" y="120" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">Background</text>
+  <text x="478" y="121" font-size="14" fill="#b4b2a9" text-anchor="middle">+</text>
+  <text x="160" y="152" font-size="11.5" fill="#f1efe8" text-anchor="start" font-weight="600">Ring</text>
+  <text x="478" y="153" font-size="14" fill="#b4b2a9" text-anchor="middle">+</text>
+  <line x1="26" y1="294" x2="496" y2="294" stroke="#444441" stroke-width="1"/>
+  <rect x="384" y="302" width="50" height="22" rx="5" fill="#2c2c2a" stroke="#b4b2a9" stroke-width="1"/>
+  <text x="409" y="317" font-size="10.5" fill="#f1efe8" text-anchor="middle">Done</text>
+  <rect x="440" y="302" width="56" height="22" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
+  <text x="468" y="317" font-size="10.5" fill="#b4b2a9" text-anchor="middle">Cancel</text>
+  <path d="M556 76 L502 76" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="564" y="72" font-size="11.5" fill="#85b7eb" text-anchor="start">this key already</text>
+  <text x="564" y="87" font-size="11.5" fill="#85b7eb" text-anchor="start">or pick another</text>
+  <path d="M556 136 L502 136" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="564" y="132" font-size="11.5" fill="#85b7eb" text-anchor="start">its colors,</text>
+  <text x="564" y="147" font-size="11.5" fill="#85b7eb" text-anchor="start">a part at a time</text>
+  <path d="M556 242 L146 242" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="564" y="246" font-size="11.5" fill="#85b7eb" text-anchor="start">your text</text>
+  <path d="M556 278 L116 278" stroke="#85b7eb" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <text x="564" y="274" font-size="11.5" fill="#85b7eb" text-anchor="start">a second text,</text>
+  <text x="564" y="289" font-size="11.5" fill="#85b7eb" text-anchor="start">at each press</text>
 </svg>

@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 318" font-family="system-ui, sans-serif">
-  <!-- Our own drawing (no screenshot), the guide: the "+" on an output's line, "Curve" or "Saturation", then the saturation's window: what moves it, its maximum, the live graph. -->
+  <!-- Our own drawing (no screenshot), the guide: the "+" on an output's line, "Curve", "Saturation" or "Trim", then the saturation's window: what moves it, its maximum, the live graph. -->
   <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#85b7eb"/></marker></defs>
   <text x="10" y="16" font-size="13" fill="#888780" text-anchor="start">1</text>
-  <rect x="10" y="24" width="280" height="130" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
+  <rect x="10" y="24" width="280" height="154" rx="8" fill="#262523" stroke="none" stroke-width="1"/>
   <rect x="22" y="38" width="256" height="30" rx="5" fill="#2c2c2a" stroke="#444441" stroke-width="1"/>
   <text x="32" y="57" font-size="11.5" fill="#f1efe8" text-anchor="start">→ vJoy 1 X</text>
   <text x="262" y="58" font-size="15" fill="#f1efe8" text-anchor="middle" font-weight="600">+</text>
   <ellipse cx="262" cy="53" rx="15" ry="13" fill="none" stroke="#85b7eb" stroke-width="2.5"/>
-  <rect x="178" y="74" width="100" height="56" rx="5" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
+  <rect x="178" y="74" width="100" height="80" rx="5" fill="#1f1e1c" stroke="#6b6a66" stroke-width="1"/>
   <text x="190" y="94" font-size="11.5" fill="#b4b2a9" text-anchor="start">Curve</text>
   <text x="190" y="118" font-size="11.5" fill="#f1efe8" text-anchor="start">Saturation</text>
+  <text x="190" y="142" font-size="11.5" fill="#b4b2a9" text-anchor="start">Trim</text>
   <rect x="182" y="103" width="92" height="22" rx="4" fill="none" stroke="#85b7eb" stroke-width="1.5"/>
   <path d="M298 100 L326 100" stroke="#85b7eb" stroke-width="3" fill="none" marker-end="url(#ah)"/>
   <text x="336" y="16" font-size="13" fill="#888780" text-anchor="start">2</text>

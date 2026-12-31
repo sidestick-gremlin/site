@@ -546,6 +546,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#bindings-read" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The devices' file
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The devices&#x27; file">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cant-read-bindingstoml" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        "Can't read bindings.toml"
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#devices-online" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1532,6 +1560,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#bindings-read" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The devices' file
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The devices&#x27; file">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cant-read-bindingstoml" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        "Can't read bindings.toml"
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#devices-online" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1768,6 +1824,16 @@
 <h1 id="your-devices">Your devices<a class="headerlink" href="#your-devices" title="Permanent link">&para;</a></h1>
 <p>The doctor's "Devices" line looks at the devices your profile uses: are they there, do they stay there, can
 SideStick tell them apart, are their axes calibrated.</p>
+<h2 id="bindings-read">The devices' file<a class="headerlink" href="#bindings-read" title="Permanent link">&para;</a></h2>
+<h3 id="cant-read-bindingstoml">"Can't read bindings.toml"<a class="headerlink" href="#cant-read-bindingstoml" title="Permanent link">&para;</a></h3>
+<p>SideStick keeps what it knows about your devices in <code>bindings.toml</code>: their names, calibration and LEDs. It can't read the file any more, most
+often after a change by hand. The card says on which line and why.</p>
+<ul>
+<li><strong>"Show in folder"</strong>, open the file with Notepad and fix that line. SideStick reads it again by itself.</li>
+<li>Can't find the mistake? The file before its last change is beside it: <code>bindings.toml.bak</code>.</li>
+<li><strong>"your devices stay as they were"</strong>: you can fly meanwhile, only changes to a device wait.</li>
+<li><strong>"your devices are unknown"</strong>: SideStick started with the file broken, so it can't switch on until it's fixed.</li>
+</ul>
 <h2 id="devices-online">Devices online<a class="headerlink" href="#devices-online" title="Permanent link">&para;</a></h2>
 <h3 id="missing">"… missing"<a class="headerlink" href="#missing" title="Permanent link">&para;</a></h3>
 <p>A device your profile uses isn't there: what it drives does nothing. Is it plugged in? Try its cable, another USB
@@ -1877,6 +1943,9 @@ it tells you.</p>
   its edges to make it wider or narrower (Ctrl + mouse wheel zooms in on it).</li>
 <li><strong>A detent</strong> (a notch in a throttle's travel): "Add a rest zone" puts one in the middle of the travel; drag it
   onto the detent. The axis holds one value there. "Remove the rest zone" takes it away.</li>
+<li><strong>These two say where the axis rests</strong>, so where it goes when you switch off or if its device drops out: a throttle goes
+  back to 0 %, a stick to its middle. <strong>A throttle with a reverse</strong> rests in its middle: add a rest zone there. "Apply",
+  and everything you mapped on that axis follows, in every profile.</li>
 <li><strong>A shaky axis</strong>: SideStick may suggest ignoring the smallest changes, as much as the axis shakes at rest (a
   little less precision, no lag). A stick with soft springs and no hard center sways at rest, which isn't shaking:
   if yours does, untick it.</li>
