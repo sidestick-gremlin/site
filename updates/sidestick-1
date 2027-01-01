@@ -1,9 +1,48 @@
 untrusted comment: SideStick
-RUT2Z4QPV8Nsx+DJyyJ9y1B7t8sWk2H0xxYWrLNqBKELztV7I+5qQgPbWWvoQ7Y1j0t0yCZ0HzzfXSXzd2b/bmoScZ3HIWamTQw=
-trusted comment: timestamp:1798752168
-JVe2rG1CHTEeEuyjc5QqPKreq3kmQErhOlu5GaP4twAehqrdFcmnnb1AUduxbRF5WmKQ52sGB/uZ1PhNn2rzDQ==
+RUT2Z4QPV8NsxwQ9cQC6Gm7hl6Sfe1GW4stDz2nA0vf9v4BOOGXtbHZqaomqpLXxOQ0vxNimMKEik60hNH+MPDugxMFvtEFK8gM=
+trusted comment: timestamp:1798834028
+9ZLAQGoqRILCJxDwWgULfdX96u2s/Yn3CFend7na6Zm7uVK2jeP22FMupMtaU/tE3VuKbaMqPU9XTazp47AFCQ==
 
 changes = """
+## SideStick 0.9.4 (2027-01-01)
+
+**Your Loupedeck's keys show a gauge, an icon or your own picture and a button can set a knob where you like it.**
+
+### Before you fly
+
+- **Going back to 0.9.3**: it can't open a profile that uses one of the new things below (a key's look, your own picture, a screen in a
+  saturation or a trim, a button that sets an axis). To keep a way back, click "Back up everything" in Settings before you try them.
+- **"Detach" is gone from the saturation's window.** An axis that wants a saturation of its own: take the shared one off, then add a new one.
+
+### New
+
+- **A key's look**: a number, a ring, a dial, a bar, a graph of its last 30 seconds, a text or one of 48 icons. In the "Screen" window, "Look"
+  shows each one live, on your own key: click the one you like.
+- **Your own picture on a key**, a PNG or a JPG: under "Icon", "A picture of yours…". Its black lights up in the key's color. Your
+  pictures never go with a profile you share.
+- **A saturation and a trim show on a key** what they really do, "Trim +12 %": in their own window, under "Screen", click the red dot, then
+  hold Ctrl and press the key.
+- **"Set an axis to…"**: a button puts a knob you made an axis at a place, back to 0 for example. In a cycle, each press can go to the next
+  one: combat, landing, 0.
+- **A new cycle starts empty**: add your own rows, "Done" waits for two. You can delete any row now.
+- **The pre-map shows what doesn't fit**: "axes 9/8", the 9 in red.
+
+### Fixed
+
+- **A trim added next to a saturation** opened the saturation's window. "Cancel" there took the saturation away. Each opens its own now.
+- **"Add without them"**, on a device you bring back into a profile, left the axes made from its knobs. They go too now, the question tells
+  you which ones and Ctrl+Z undoes it.
+- **A light that comes from your game** has its name in the "Screen" window. It was a long code.
+- **"Follows", in a cycle's window**, offered every add-on on your PC. It lists only your profile's now.
+
+### Known bugs
+
+- **The window can close and come back by itself** while Discord streams it, as another of its windows opens or closes.
+- **A profile written by hand with two saturations on one output** doesn't open, since 0.9.3: keep one of them.
+
+What 0.9.0 says below about known bugs still holds, except that there's an add-on to download now. The lowest brightness in a dark room is no
+longer a question: we tried it on the Loupedeck's screen and it's fine.
+
 ## SideStick 0.9.3 (2027-01-01)
 
 **Your Loupedeck's keys light up and a knob can trim your stick.** A few things from 0.9.2 change with it: read these first.
@@ -115,8 +154,8 @@ we've never seen. If something doesn't, the beetle at the top right ("Report") t
 What's coming next is on our roadmap: github.com/sidestick-gremlin/sidestick, `docs/ROADMAP.md`.
 """
 format = 1
-sha256 = "a6bbdb6629eac64b602ec1761986ad39c1a1df6ff8d898ecd562342e14f45084"
-size = 14418952
-url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.3/SideStick-0.9.3.zip"
-version = "0.9.3"
+sha256 = "fa9a186cc3daa125b059e7c31f0ee008357a3e5da45f926382e8da4e025f69d5"
+size = 16157781
+url = "https://github.com/sidestick-gremlin/sidestick/releases/download/v0.9.4/SideStick-0.9.4.zip"
+version = "0.9.4"
 what = "sidestick"
